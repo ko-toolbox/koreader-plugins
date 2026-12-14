@@ -15,25 +15,25 @@ A collection of 128 game and utility plugins for [KOReader](https://koreader.roc
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/t2ym5u/2048.koplugin"><img src="images/2048.png" width="160"></a><br><sub>2048</sub></td>
-<td align="center" width="25%"><a href="https://github.com/t2ym5u/anagram.koplugin"><img src="images/anagram.png" width="160"></a><br><sub>Anagram</sub></td>
-<td align="center" width="25%"><a href="https://github.com/t2ym5u/arrowsudoku.koplugin"><img src="images/arrow-sudoku.png" width="160"></a><br><sub>Arrow Sudoku</sub></td>
-<td align="center" width="25%"><a href="https://github.com/t2ym5u/betweenlines.koplugin"><img src="images/between-lines-sudoku.png" width="160"></a><br><sub>Between Lines Sudoku</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/2048.koplugin"><img src="images/2048.png" width="160"></a><br><sub>2048</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/anagram.koplugin"><img src="images/anagram.png" width="160"></a><br><sub>Anagram</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/arrowsudoku.koplugin"><img src="images/arrow-sudoku.png" width="160"></a><br><sub>Arrow Sudoku</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/betweenlines.koplugin"><img src="images/between-lines-sudoku.png" width="160"></a><br><sub>Between Lines Sudoku</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/t2ym5u/binairo.koplugin"><img src="images/binairo.png" width="160"></a><br><sub>Binairo</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/boggle.koplugin"><img src="images/boggle.png" width="160"></a><br><sub>Boggle</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/bridges.koplugin"><img src="images/bridges.png" width="160"></a><br><sub>Bridges</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/cave.koplugin"><img src="images/cave.png" width="160"></a><br><sub>Cave</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/binairo.koplugin"><img src="images/binairo.png" width="160"></a><br><sub>Binairo</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/boggle.koplugin"><img src="images/boggle.png" width="160"></a><br><sub>Boggle</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/bridges.koplugin"><img src="images/bridges.png" width="160"></a><br><sub>Bridges</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/cave.koplugin"><img src="images/cave.png" width="160"></a><br><sub>Cave</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/t2ym5u/chess.koplugin"><img src="images/chess.png" width="160"></a><br><sub>Échecs</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/fifteen.koplugin"><img src="images/fifteen-puzzle.png" width="160"></a><br><sub>Fifteen Puzzle</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/fillomino.koplugin"><img src="images/fillomino.png" width="160"></a><br><sub>Fillomino</sub></td>
-<td align="center"><a href="https://github.com/t2ym5u/futoshiki.koplugin"><img src="images/futoshiki.png" width="160"></a><br><sub>Futoshiki</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/chess.koplugin"><img src="images/chess.png" width="160"></a><br><sub>Échecs</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/fifteen.koplugin"><img src="images/fifteen-puzzle.png" width="160"></a><br><sub>Fifteen Puzzle</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/fillomino.koplugin"><img src="images/fillomino.png" width="160"></a><br><sub>Fillomino</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/futoshiki.koplugin"><img src="images/futoshiki.png" width="160"></a><br><sub>Futoshiki</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/t2ym5u/sudokukiller.koplugin"><img src="images/killer-sudoku.png" width="160"></a><br><sub>Sudoku Killer</sub></td>
+<td align="center"><a href="https://github.com/ko-toolbox/sudokukiller.koplugin"><img src="images/killer-sudoku.png" width="160"></a><br><sub>Sudoku Killer</sub></td>
 <td></td>
 <td></td>
 <td></td>

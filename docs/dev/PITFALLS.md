@@ -69,6 +69,10 @@
   archive again. The release CI of a just-unarchived repo may fail on a tag
   race, which is harmless for a retired plugin.
 - Forks have Actions and Issues disabled by default.
+- Plugin repos moved from `t2ym5u` to `ko-toolbox` on 2026-12-14. Devices and
+  old links still use `t2ym5u/...` URLs, which keep working only through
+  GitHub's redirects: never create a repo under `t2ym5u` with the name of a
+  moved one, it silently kills that redirect (`docs/dev/MIGRATION-ORG.md`).
 - A commit made in an archived plugin's checkout cannot be pushed, and a
   monorepo pointer to it breaks `git submodule update` on every fresh clone.
   arrowwords stayed that way from 2026-08 to 2026-11-12 (pointer to a commit

@@ -49,7 +49,7 @@ repos, archive or delete. A GO for one batch does not cover the next.
      see `AGENTS.md`.
 5. **CI:** watch "Release plugins" and "Update manifest.json" with
    `gh run watch <id> --exit-status`. Then check that every
-   `gh release view v<ver> -R t2ym5u/<id>.koplugin` exists.
+   `gh release view v<ver> -R ko-toolbox/<id>.koplugin` exists.
 6. Update the docs (`README.md` plugin count, `docs/README.md` table, games
    count) and your memory notes.
 
@@ -66,12 +66,12 @@ repos, archive or delete. A GO for one batch does not cover the next.
 3. Run `echo y | ./scripts/new_plugin.sh <id>`. It creates the public repo,
    pushes, registers the submodule, and regenerates the manifest.
 4. Set the topic with
-   `gh api -X PUT repos/t2ym5u/<id>.koplugin/topics -f "names[]=koreader-plugins"`.
+   `gh api -X PUT repos/ko-toolbox/<id>.koplugin/topics -f "names[]=koreader-plugins"`.
    Set branch protection (§ GitHub conventions below), then run
    `./scripts/sync_community_files.sh`. `new_plugin.sh` does not add the
    topic yet.
 5. Set `raw_base_url` in the manifest entry:
-   `https://raw.githubusercontent.com/t2ym5u/<id>.koplugin/main/`.
+   `https://raw.githubusercontent.com/ko-toolbox/<id>.koplugin/main/`.
    update_manifest never sets it.
 6. Add a row to the `docs/README.md` table, update the counts, then release
    the monorepo as above.
@@ -96,10 +96,10 @@ repos, archive or delete. A GO for one batch does not cover the next.
 5. Update the plugin counts in `README.md` and `docs/README.md`, remove the
    plugin's row from the `docs/README.md` table, and add it to the
    set-aside list below and in `AGENTS.md` § Workflow.
-6. Run `gh repo archive t2ym5u/<id>.koplugin --yes`, after its release CI
+6. Run `gh repo archive ko-toolbox/<id>.koplugin --yes`, after its release CI
    has finished.
    - To push to an archived repo later, run
-     `gh api -X PATCH repos/t2ym5u/<id>.koplugin -F archived=false`, push,
+     `gh api -X PATCH repos/ko-toolbox/<id>.koplugin -F archived=false`, push,
      then set `archived=true` again.
    - `gh repo unarchive` sometimes fails with a GraphQL error. The REST call
      above works.
@@ -121,7 +121,7 @@ repos, archive or delete. A GO for one batch does not cover the next.
 
 ## GitHub conventions
 
-They apply to every active `t2ym5u/*.koplugin` repo. Skip
+They apply to every active `ko-toolbox/*.koplugin` repo. Skip
 `game-common`/`sudoku-common` (shared libraries, not plugins) and the
 set-aside plugins. `checkers.koplugin` is a fork (§ Forks) and is treated
 like the others.
@@ -131,12 +131,12 @@ like the others.
 Every active repo carries the topic `koreader-plugins` (GitHub topics are
 lowercase-hyphenated only):
 ```bash
-gh api -X PUT "repos/t2ym5u/<name>.koplugin/topics" -f "names[]=koreader-plugins"
+gh api -X PUT "repos/ko-toolbox/<name>.koplugin/topics" -f "names[]=koreader-plugins"
 ```
 To audit topics across the account in one call instead of looping
 `gh repo view` per repo (slow, hits transient TLS timeouts at scale):
 ```bash
-gh api "users/t2ym5u/repos?per_page=100&type=owner" --paginate \
+gh api "users/ko-toolbox/repos?per_page=100&type=owner" --paginate \
   --jq '.[] | "\(.name)\t\(.topics|join(","))"'
 ```
 
@@ -162,7 +162,7 @@ branch as the release owner, and the release CI (`release-plugin.yml`) only
 triggers on `push`, never `pull_request`. Requiring a PR or a status check
 would break that automation. Applied with:
 ```bash
-gh api -X PUT "repos/t2ym5u/<name>.koplugin/branches/<branch>/protection" \
+gh api -X PUT "repos/ko-toolbox/<name>.koplugin/branches/<branch>/protection" \
   --input - <<'EOF'
 {"required_status_checks": null, "enforce_admins": false,
  "required_pull_request_reviews": null, "restrictions": null,
@@ -172,7 +172,7 @@ EOF
 
 ## Forks (checkers)
 
-- `origin` is `t2ym5u/checkers.koplugin` and `upstream` is kbarni (it was
+- `origin` is `ko-toolbox/checkers.koplugin` and `upstream` is kbarni (it was
   kbarni's repo until 2026-11-04).
 - GitHub disables Issues and Actions on forks by default. Enable both, or no
   release is ever created:
@@ -183,5 +183,5 @@ EOF
 
 ## User patches repo
 
-The user patches (`2-*.lua`, repo `t2ym5u/koreader-user-patches`, usually checked out next to this monorepo) are a separate
+The user patches (`2-*.lua`, repo `ko-toolbox/koreader-user-patches`, usually checked out next to this monorepo) are a separate
 repo with its own README. It is committed and pushed separately.

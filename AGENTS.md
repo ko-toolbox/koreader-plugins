@@ -1,8 +1,10 @@
 # AGENTS.md — koreader-plugins
 
 Monorepo of ~121 KOReader game/utility plugins for the owner's e-reader, one git submodule per
-`*.koplugin` (repos `t2ym5u/<id>.koplugin`), plus the shared-library submodules `game-common`
-and `sudoku-common`. Build and release commands: `README.md`; plugin list: `docs/README.md`.
+`*.koplugin` (repos `ko-toolbox/<id>.koplugin`), plus the shared-library submodules `game-common`
+and `sudoku-common`. Plugin repos live in the `ko-toolbox` organisation; this index stays
+`t2ym5u/koreader-plugins` until phase 2 of `docs/dev/MIGRATION-ORG.md`.
+Build and release commands: `README.md`; plugin list: `docs/README.md`.
 General agent rules (GO before publishing, verification, `HANDOFF.md`) come from agent-kit and
 are not repeated here.
 

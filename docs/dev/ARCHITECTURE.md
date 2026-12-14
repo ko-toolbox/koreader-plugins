@@ -5,7 +5,7 @@ This is how the fleet fits together. Read it before changing anything shared.
 ## Layout
 
 - The monorepo holds about 115 plugins, each a git submodule `*.koplugin`
-  backed by its own repo `t2ym5u/<id>.koplugin`.
+  backed by its own repo `ko-toolbox/<id>.koplugin`.
 - `checkers.koplugin` is a fork of `kbarni/checkers.koplugin`. Its `upstream`
   remote points at kbarni.
 - There are two shared libraries, both submodules, versioned by git tag only:
