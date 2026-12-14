@@ -1,543 +1,543 @@
 [submodule "2048.koplugin"]
 	path = 2048.koplugin
-	url = https://github.com/t2ym5u/2048.koplugin.git
+	url = https://github.com/ko-toolbox/2048.koplugin.git
 	branch = main
 [submodule "anagram.koplugin"]
 	path = anagram.koplugin
-	url = https://github.com/t2ym5u/anagram.koplugin.git
+	url = https://github.com/ko-toolbox/anagram.koplugin.git
 	branch = main
 [submodule "arrowsudoku.koplugin"]
 	path = arrowsudoku.koplugin
-	url = https://github.com/t2ym5u/arrowsudoku.koplugin.git
+	url = https://github.com/ko-toolbox/arrowsudoku.koplugin.git
 	branch = main
 [submodule "arrowwords.koplugin"]
 	path = arrowwords.koplugin
-	url = https://github.com/t2ym5u/arrowwords.koplugin.git
+	url = https://github.com/ko-toolbox/arrowwords.koplugin.git
 	branch = main
 [submodule "balance.koplugin"]
 	path = balance.koplugin
-	url = https://github.com/t2ym5u/balance.koplugin.git
+	url = https://github.com/ko-toolbox/balance.koplugin.git
 	branch = main
 [submodule "battleship.koplugin"]
 	path = battleship.koplugin
-	url = https://github.com/t2ym5u/battleship.koplugin.git
+	url = https://github.com/ko-toolbox/battleship.koplugin.git
 	branch = main
 [submodule "betweenlines.koplugin"]
 	path = betweenlines.koplugin
-	url = https://github.com/t2ym5u/betweenlines.koplugin.git
+	url = https://github.com/ko-toolbox/betweenlines.koplugin.git
 	branch = main
 [submodule "boggle.koplugin"]
 	path = boggle.koplugin
-	url = https://github.com/t2ym5u/boggle.koplugin.git
+	url = https://github.com/ko-toolbox/boggle.koplugin.git
 	branch = main
 [submodule "boggleparty.koplugin"]
 	path = boggleparty.koplugin
-	url = https://github.com/t2ym5u/boggleparty.koplugin.git
+	url = https://github.com/ko-toolbox/boggleparty.koplugin.git
 	branch = master
 [submodule "bridges.koplugin"]
 	path = bridges.koplugin
-	url = https://github.com/t2ym5u/bridges.koplugin.git
+	url = https://github.com/ko-toolbox/bridges.koplugin.git
 	branch = main
 [submodule "cave.koplugin"]
 	path = cave.koplugin
-	url = https://github.com/t2ym5u/cave.koplugin.git
+	url = https://github.com/ko-toolbox/cave.koplugin.git
 	branch = main
 [submodule "colornonogram.koplugin"]
 	path = colornonogram.koplugin
-	url = https://github.com/t2ym5u/colornonogram.koplugin.git
+	url = https://github.com/ko-toolbox/colornonogram.koplugin.git
 	branch = main
 [submodule "cryptogram.koplugin"]
 	path = cryptogram.koplugin
-	url = https://github.com/t2ym5u/cryptogram.koplugin.git
+	url = https://github.com/ko-toolbox/cryptogram.koplugin.git
 	branch = main
 [submodule "fifteen.koplugin"]
 	path = fifteen.koplugin
-	url = https://github.com/t2ym5u/fifteen.koplugin.git
+	url = https://github.com/ko-toolbox/fifteen.koplugin.git
 	branch = main
 [submodule "fillomino.koplugin"]
 	path = fillomino.koplugin
-	url = https://github.com/t2ym5u/fillomino.koplugin.git
+	url = https://github.com/ko-toolbox/fillomino.koplugin.git
 	branch = main
 [submodule "futoshiki.koplugin"]
 	path = futoshiki.koplugin
-	url = https://github.com/t2ym5u/futoshiki.koplugin.git
+	url = https://github.com/ko-toolbox/futoshiki.koplugin.git
 	branch = main
 [submodule "galaxies.koplugin"]
 	path = galaxies.koplugin
-	url = https://github.com/t2ym5u/galaxies.koplugin.git
+	url = https://github.com/ko-toolbox/galaxies.koplugin.git
 	branch = main
 [submodule "game-common"]
 	path = game-common
-	url = https://github.com/t2ym5u/game-common.git
+	url = https://github.com/ko-toolbox/game-common.git
 	branch = main
 [submodule "gomoku.koplugin"]
 	path = gomoku.koplugin
-	url = https://github.com/t2ym5u/gomoku.koplugin.git
+	url = https://github.com/ko-toolbox/gomoku.koplugin.git
 	branch = main
 [submodule "hangman.koplugin"]
 	path = hangman.koplugin
-	url = https://github.com/t2ym5u/hangman.koplugin.git
+	url = https://github.com/ko-toolbox/hangman.koplugin.git
 	branch = main
 [submodule "hanoi.koplugin"]
 	path = hanoi.koplugin
-	url = https://github.com/t2ym5u/hanoi.koplugin.git
+	url = https://github.com/ko-toolbox/hanoi.koplugin.git
 	branch = main
 [submodule "hidato.koplugin"]
 	path = hidato.koplugin
-	url = https://github.com/t2ym5u/hidato.koplugin.git
+	url = https://github.com/ko-toolbox/hidato.koplugin.git
 	branch = main
 [submodule "hitori.koplugin"]
 	path = hitori.koplugin
-	url = https://github.com/t2ym5u/hitori.koplugin.git
+	url = https://github.com/ko-toolbox/hitori.koplugin.git
 	branch = main
 [submodule "kakuro.koplugin"]
 	path = kakuro.koplugin
-	url = https://github.com/t2ym5u/kakuro.koplugin.git
+	url = https://github.com/ko-toolbox/kakuro.koplugin.git
 	branch = main
 [submodule "kenken.koplugin"]
 	path = kenken.koplugin
-	url = https://github.com/t2ym5u/kenken.koplugin.git
+	url = https://github.com/ko-toolbox/kenken.koplugin.git
 	branch = main
 [submodule "lightup.koplugin"]
 	path = lightup.koplugin
-	url = https://github.com/t2ym5u/lightup.koplugin.git
+	url = https://github.com/ko-toolbox/lightup.koplugin.git
 	branch = main
 [submodule "mastermind.koplugin"]
 	path = mastermind.koplugin
-	url = https://github.com/t2ym5u/mastermind.koplugin.git
+	url = https://github.com/ko-toolbox/mastermind.koplugin.git
 	branch = main
 [submodule "masyu.koplugin"]
 	path = masyu.koplugin
-	url = https://github.com/t2ym5u/masyu.koplugin.git
+	url = https://github.com/ko-toolbox/masyu.koplugin.git
 	branch = main
 [submodule "memory.koplugin"]
 	path = memory.koplugin
-	url = https://github.com/t2ym5u/memory.koplugin.git
+	url = https://github.com/ko-toolbox/memory.koplugin.git
 	branch = main
 [submodule "minesweeper.koplugin"]
 	path = minesweeper.koplugin
-	url = https://github.com/t2ym5u/minesweeper.koplugin.git
+	url = https://github.com/ko-toolbox/minesweeper.koplugin.git
 	branch = main
 [submodule "nonogram.koplugin"]
 	path = nonogram.koplugin
-	url = https://github.com/t2ym5u/nonogram.koplugin.git
+	url = https://github.com/ko-toolbox/nonogram.koplugin.git
 	branch = main
 [submodule "numberlink.koplugin"]
 	path = numberlink.koplugin
-	url = https://github.com/t2ym5u/numberlink.koplugin.git
+	url = https://github.com/ko-toolbox/numberlink.koplugin.git
 	branch = main
 [submodule "numbrix.koplugin"]
 	path = numbrix.koplugin
-	url = https://github.com/t2ym5u/numbrix.koplugin.git
+	url = https://github.com/ko-toolbox/numbrix.koplugin.git
 	branch = main
 [submodule "nurikabe.koplugin"]
 	path = nurikabe.koplugin
-	url = https://github.com/t2ym5u/nurikabe.koplugin.git
+	url = https://github.com/ko-toolbox/nurikabe.koplugin.git
 	branch = main
 [submodule "othello.koplugin"]
 	path = othello.koplugin
-	url = https://github.com/t2ym5u/othello.koplugin.git
+	url = https://github.com/ko-toolbox/othello.koplugin.git
 	branch = main
 [submodule "pickomino.koplugin"]
 	path = pickomino.koplugin
-	url = https://github.com/t2ym5u/pickomino.koplugin.git
+	url = https://github.com/ko-toolbox/pickomino.koplugin.git
 	branch = main
 [submodule "pictionary.koplugin"]
 	path = pictionary.koplugin
-	url = https://github.com/t2ym5u/pictionary.koplugin.git
+	url = https://github.com/ko-toolbox/pictionary.koplugin.git
 	branch = master
 [submodule "quiz.koplugin"]
 	path = quiz.koplugin
-	url = https://github.com/t2ym5u/quiz.koplugin.git
+	url = https://github.com/ko-toolbox/quiz.koplugin.git
 	branch = master
 [submodule "rippleeffect.koplugin"]
 	path = rippleeffect.koplugin
-	url = https://github.com/t2ym5u/rippleeffect.koplugin.git
+	url = https://github.com/ko-toolbox/rippleeffect.koplugin.git
 	branch = main
 [submodule "sandwichsudoku.koplugin"]
 	path = sandwichsudoku.koplugin
-	url = https://github.com/t2ym5u/sandwichsudoku.koplugin.git
+	url = https://github.com/ko-toolbox/sandwichsudoku.koplugin.git
 	branch = main
 [submodule "shikaku.koplugin"]
 	path = shikaku.koplugin
-	url = https://github.com/t2ym5u/shikaku.koplugin.git
+	url = https://github.com/ko-toolbox/shikaku.koplugin.git
 	branch = main
 [submodule "skyscraper.koplugin"]
 	path = skyscraper.koplugin
-	url = https://github.com/t2ym5u/skyscraper.koplugin.git
+	url = https://github.com/ko-toolbox/skyscraper.koplugin.git
 	branch = main
 [submodule "slitherlink.koplugin"]
 	path = slitherlink.koplugin
-	url = https://github.com/t2ym5u/slitherlink.koplugin.git
+	url = https://github.com/ko-toolbox/slitherlink.koplugin.git
 	branch = main
 [submodule "sokoban.koplugin"]
 	path = sokoban.koplugin
-	url = https://github.com/t2ym5u/sokoban.koplugin.git
+	url = https://github.com/ko-toolbox/sokoban.koplugin.git
 	branch = main
 [submodule "starbattle.koplugin"]
 	path = starbattle.koplugin
-	url = https://github.com/t2ym5u/starbattle.koplugin.git
+	url = https://github.com/ko-toolbox/starbattle.koplugin.git
 	branch = main
 [submodule "startmenu.koplugin"]
 	path = startmenu.koplugin
-	url = https://github.com/t2ym5u/startmenu.koplugin.git
+	url = https://github.com/ko-toolbox/startmenu.koplugin.git
 	branch = main
 [submodule "sudoku-common"]
 	path = sudoku-common
-	url = https://github.com/t2ym5u/sudoku-common.git
+	url = https://github.com/ko-toolbox/sudoku-common.git
 	branch = master
 [submodule "sudokux.koplugin"]
 	path = sudokux.koplugin
-	url = https://github.com/t2ym5u/sudokux.koplugin.git
+	url = https://github.com/ko-toolbox/sudokux.koplugin.git
 	branch = main
 [submodule "suguru.koplugin"]
 	path = suguru.koplugin
-	url = https://github.com/t2ym5u/suguru.koplugin.git
+	url = https://github.com/ko-toolbox/suguru.koplugin.git
 	branch = main
 [submodule "taboo.koplugin"]
 	path = taboo.koplugin
-	url = https://github.com/t2ym5u/taboo.koplugin.git
+	url = https://github.com/ko-toolbox/taboo.koplugin.git
 	branch = master
 [submodule "tapa.koplugin"]
 	path = tapa.koplugin
-	url = https://github.com/t2ym5u/tapa.koplugin.git
+	url = https://github.com/ko-toolbox/tapa.koplugin.git
 	branch = main
 [submodule "tatami.koplugin"]
 	path = tatami.koplugin
-	url = https://github.com/t2ym5u/tatami.koplugin.git
+	url = https://github.com/ko-toolbox/tatami.koplugin.git
 	branch = main
 [submodule "tents.koplugin"]
 	path = tents.koplugin
-	url = https://github.com/t2ym5u/tents.koplugin.git
+	url = https://github.com/ko-toolbox/tents.koplugin.git
 	branch = main
 [submodule "thermosudoku.koplugin"]
 	path = thermosudoku.koplugin
-	url = https://github.com/t2ym5u/thermosudoku.koplugin.git
+	url = https://github.com/ko-toolbox/thermosudoku.koplugin.git
 	branch = main
 [submodule "windoku.koplugin"]
 	path = windoku.koplugin
-	url = https://github.com/t2ym5u/windoku.koplugin.git
+	url = https://github.com/ko-toolbox/windoku.koplugin.git
 	branch = main
 [submodule "wordle.koplugin"]
 	path = wordle.koplugin
-	url = https://github.com/t2ym5u/wordle.koplugin.git
+	url = https://github.com/ko-toolbox/wordle.koplugin.git
 	branch = main
 [submodule "wordsearch.koplugin"]
 	path = wordsearch.koplugin
-	url = https://github.com/t2ym5u/wordsearch.koplugin.git
+	url = https://github.com/ko-toolbox/wordsearch.koplugin.git
 	branch = main
 [submodule "sudoku.koplugin"]
 	path = sudoku.koplugin
-	url = https://github.com/t2ym5u/sudoku.koplugin.git
+	url = https://github.com/ko-toolbox/sudoku.koplugin.git
 	branch = main
 [submodule "sudokukiller.koplugin"]
 	path = sudokukiller.koplugin
-	url = https://github.com/t2ym5u/sudokukiller.koplugin.git
+	url = https://github.com/ko-toolbox/sudokukiller.koplugin.git
 	branch = master
 [submodule "dashboard.koplugin"]
 	path = dashboard.koplugin
-	url = https://github.com/t2ym5u/dashboard.koplugin.git
+	url = https://github.com/ko-toolbox/dashboard.koplugin.git
 	branch = main
 [submodule "binairo.koplugin"]
 	path = binairo.koplugin
-	url = https://github.com/t2ym5u/binairo.koplugin.git
+	url = https://github.com/ko-toolbox/binairo.koplugin.git
 [submodule "doubleornothing.koplugin"]
 	path = doubleornothing.koplugin
-	url = https://github.com/t2ym5u/doubleornothing.koplugin.git
+	url = https://github.com/ko-toolbox/doubleornothing.koplugin.git
 	branch = main
 [submodule "dice.koplugin"]
 	path = dice.koplugin
-	url = https://github.com/t2ym5u/dice.koplugin.git
+	url = https://github.com/ko-toolbox/dice.koplugin.git
 	branch = main
 [submodule "backgammon.koplugin"]
 	path = backgammon.koplugin
-	url = https://github.com/t2ym5u/backgammon.koplugin.git
+	url = https://github.com/ko-toolbox/backgammon.koplugin.git
 	branch = main
 [submodule "go.koplugin"]
 	path = go.koplugin
-	url = https://github.com/t2ym5u/go.koplugin.git
+	url = https://github.com/ko-toolbox/go.koplugin.git
 	branch = main
 [submodule "solitaire.koplugin"]
 	path = solitaire.koplugin
-	url = https://github.com/t2ym5u/solitaire.koplugin.git
+	url = https://github.com/ko-toolbox/solitaire.koplugin.git
 	branch = main
 [submodule "wordladder.koplugin"]
 	path = wordladder.koplugin
-	url = https://github.com/t2ym5u/wordladder.koplugin.git
+	url = https://github.com/ko-toolbox/wordladder.koplugin.git
 	branch = main
 [submodule "chess.koplugin"]
 	path = chess.koplugin
-	url = https://github.com/t2ym5u/chess.koplugin.git
+	url = https://github.com/ko-toolbox/chess.koplugin.git
 	branch = main
 [submodule "chesscourse.koplugin"]
 	path = chesscourse.koplugin
-	url = https://github.com/t2ym5u/chesscourse.koplugin.git
+	url = https://github.com/ko-toolbox/chesscourse.koplugin.git
 	branch = main
 [submodule "mentalmath.koplugin"]
 	path = mentalmath.koplugin
-	url = https://github.com/t2ym5u/mentalmath.koplugin.git
+	url = https://github.com/ko-toolbox/mentalmath.koplugin.git
 	branch = main
 [submodule "numletters.koplugin"]
 	path = numletters.koplugin
-	url = https://github.com/t2ym5u/numletters.koplugin.git
+	url = https://github.com/ko-toolbox/numletters.koplugin.git
 	branch = master
 [submodule "connect4.koplugin"]
 	path = connect4.koplugin
-	url = https://github.com/t2ym5u/connect4.koplugin.git
+	url = https://github.com/ko-toolbox/connect4.koplugin.git
 	branch = main
 [submodule "checkers.koplugin"]
 	path = checkers.koplugin
-	url = https://github.com/t2ym5u/checkers.koplugin.git
+	url = https://github.com/ko-toolbox/checkers.koplugin.git
 	branch = main
 [submodule "pluginmanager.koplugin"]
 	path = pluginmanager.koplugin
-	url = https://github.com/t2ym5u/pluginmanager.koplugin.git
+	url = https://github.com/ko-toolbox/pluginmanager.koplugin.git
 	branch = main
 [submodule "opdsdir.koplugin"]
 	path = opdsdir.koplugin
-	url = https://github.com/t2ym5u/opdsdir.koplugin.git
+	url = https://github.com/ko-toolbox/opdsdir.koplugin.git
 	branch = main
 [submodule "aquarium.koplugin"]
 	path = aquarium.koplugin
-	url = https://github.com/t2ym5u/aquarium.koplugin.git
+	url = https://github.com/ko-toolbox/aquarium.koplugin.git
 	branch = main
 [submodule "magnets.koplugin"]
 	path = magnets.koplugin
-	url = https://github.com/t2ym5u/magnets.koplugin.git
+	url = https://github.com/ko-toolbox/magnets.koplugin.git
 	branch = main
 [submodule "dominosa.koplugin"]
 	path = dominosa.koplugin
-	url = https://github.com/t2ym5u/dominosa.koplugin.git
+	url = https://github.com/ko-toolbox/dominosa.koplugin.git
 	branch = main
 [submodule "netwalk.koplugin"]
 	path = netwalk.koplugin
-	url = https://github.com/t2ym5u/netwalk.koplugin.git
+	url = https://github.com/ko-toolbox/netwalk.koplugin.git
 	branch = main
 [submodule "lightsout.koplugin"]
 	path = lightsout.koplugin
-	url = https://github.com/t2ym5u/lightsout.koplugin.git
+	url = https://github.com/ko-toolbox/lightsout.koplugin.git
 	branch = main
 [submodule "signpost.koplugin"]
 	path = signpost.koplugin
-	url = https://github.com/t2ym5u/signpost.koplugin.git
+	url = https://github.com/ko-toolbox/signpost.koplugin.git
 	branch = main
 [submodule "spellingbee.koplugin"]
 	path = spellingbee.koplugin
-	url = https://github.com/t2ym5u/spellingbee.koplugin.git
+	url = https://github.com/ko-toolbox/spellingbee.koplugin.git
 	branch = main
 [submodule "tsumego.koplugin"]
 	path = tsumego.koplugin
-	url = https://github.com/t2ym5u/tsumego.koplugin.git
+	url = https://github.com/ko-toolbox/tsumego.koplugin.git
 	branch = main
 [submodule "awale.koplugin"]
 	path = awale.koplugin
-	url = https://github.com/t2ym5u/awale.koplugin.git
+	url = https://github.com/ko-toolbox/awale.koplugin.git
 	branch = main
 [submodule "morris.koplugin"]
 	path = morris.koplugin
-	url = https://github.com/t2ym5u/morris.koplugin.git
+	url = https://github.com/ko-toolbox/morris.koplugin.git
 	branch = main
 [submodule "dotsandboxes.koplugin"]
 	path = dotsandboxes.koplugin
-	url = https://github.com/t2ym5u/dotsandboxes.koplugin.git
+	url = https://github.com/ko-toolbox/dotsandboxes.koplugin.git
 	branch = main
 [submodule "hex.koplugin"]
 	path = hex.koplugin
-	url = https://github.com/t2ym5u/hex.koplugin.git
+	url = https://github.com/ko-toolbox/hex.koplugin.git
 	branch = main
 [submodule "yahtzee.koplugin"]
 	path = yahtzee.koplugin
-	url = https://github.com/t2ym5u/yahtzee.koplugin.git
+	url = https://github.com/ko-toolbox/yahtzee.koplugin.git
 	branch = main
 [submodule "farkle.koplugin"]
 	path = farkle.koplugin
-	url = https://github.com/t2ym5u/farkle.koplugin.git
+	url = https://github.com/ko-toolbox/farkle.koplugin.git
 	branch = main
 [submodule "lits.koplugin"]
 	path = lits.koplugin
-	url = https://github.com/t2ym5u/lits.koplugin.git
+	url = https://github.com/ko-toolbox/lits.koplugin.git
 	branch = main
 [submodule "norinori.koplugin"]
 	path = norinori.koplugin
-	url = https://github.com/t2ym5u/norinori.koplugin.git
+	url = https://github.com/ko-toolbox/norinori.koplugin.git
 	branch = main
 [submodule "heyawake.koplugin"]
 	path = heyawake.koplugin
-	url = https://github.com/t2ym5u/heyawake.koplugin.git
+	url = https://github.com/ko-toolbox/heyawake.koplugin.git
 	branch = main
 [submodule "tracks.koplugin"]
 	path = tracks.koplugin
-	url = https://github.com/t2ym5u/tracks.koplugin.git
+	url = https://github.com/ko-toolbox/tracks.koplugin.git
 	branch = main
 [submodule "mosaic.koplugin"]
 	path = mosaic.koplugin
-	url = https://github.com/t2ym5u/mosaic.koplugin.git
+	url = https://github.com/ko-toolbox/mosaic.koplugin.git
 	branch = main
 [submodule "bookdrop.koplugin"]
 	path = bookdrop.koplugin
-	url = https://github.com/t2ym5u/bookdrop.koplugin.git
+	url = https://github.com/ko-toolbox/bookdrop.koplugin.git
 	branch = main
 [submodule "undercover.koplugin"]
 	path = undercover.koplugin
-	url = https://github.com/t2ym5u/undercover.koplugin.git
+	url = https://github.com/ko-toolbox/undercover.koplugin.git
 	branch = main
 [submodule "werewolf.koplugin"]
 	path = werewolf.koplugin
-	url = https://github.com/t2ym5u/werewolf.koplugin.git
+	url = https://github.com/ko-toolbox/werewolf.koplugin.git
 	branch = main
 [submodule "codewords.koplugin"]
 	path = codewords.koplugin
-	url = https://github.com/t2ym5u/codewords.koplugin.git
+	url = https://github.com/ko-toolbox/codewords.koplugin.git
 	branch = main
 [submodule "whoami.koplugin"]
 	path = whoami.koplugin
-	url = https://github.com/t2ym5u/whoami.koplugin.git
+	url = https://github.com/ko-toolbox/whoami.koplugin.git
 	branch = main
 [submodule "categories.koplugin"]
 	path = categories.koplugin
-	url = https://github.com/t2ym5u/categories.koplugin.git
+	url = https://github.com/ko-toolbox/categories.koplugin.git
 	branch = main
 [submodule "threerounds.koplugin"]
 	path = threerounds.koplugin
-	url = https://github.com/t2ym5u/threerounds.koplugin.git
+	url = https://github.com/ko-toolbox/threerounds.koplugin.git
 	branch = main
 [submodule "estimation.koplugin"]
 	path = estimation.koplugin
-	url = https://github.com/t2ym5u/estimation.koplugin.git
+	url = https://github.com/ko-toolbox/estimation.koplugin.git
 	branch = main
 [submodule "liarsdice.koplugin"]
 	path = liarsdice.koplugin
-	url = https://github.com/t2ym5u/liarsdice.koplugin.git
+	url = https://github.com/ko-toolbox/liarsdice.koplugin.git
 	branch = main
 [submodule "partyquestions.koplugin"]
 	path = partyquestions.koplugin
-	url = https://github.com/t2ym5u/partyquestions.koplugin.git
+	url = https://github.com/ko-toolbox/partyquestions.koplugin.git
 	branch = main
 [submodule "textadventure.koplugin"]
 	path = textadventure.koplugin
-	url = https://github.com/t2ym5u/textadventure.koplugin.git
+	url = https://github.com/ko-toolbox/textadventure.koplugin.git
 	branch = main
 [submodule "gamebook.koplugin"]
 	path = gamebook.koplugin
-	url = https://github.com/t2ym5u/gamebook.koplugin.git
+	url = https://github.com/ko-toolbox/gamebook.koplugin.git
 	branch = main
 [submodule "detective.koplugin"]
 	path = detective.koplugin
-	url = https://github.com/t2ym5u/detective.koplugin.git
+	url = https://github.com/ko-toolbox/detective.koplugin.git
 	branch = main
 [submodule "fireworks.koplugin"]
 	path = fireworks.koplugin
-	url = https://github.com/t2ym5u/fireworks.koplugin.git
+	url = https://github.com/ko-toolbox/fireworks.koplugin.git
 	branch = main
 [submodule "passeword.koplugin"]
 	path = passeword.koplugin
-	url = https://github.com/t2ym5u/passeword.koplugin.git
+	url = https://github.com/ko-toolbox/passeword.koplugin.git
 	branch = main
 [submodule "wordpyramid.koplugin"]
 	path = wordpyramid.koplugin
-	url = https://github.com/t2ym5u/wordpyramid.koplugin.git
+	url = https://github.com/ko-toolbox/wordpyramid.koplugin.git
 	branch = main
 [submodule "trafficjam.koplugin"]
 	path = trafficjam.koplugin
-	url = https://github.com/t2ym5u/trafficjam.koplugin.git
+	url = https://github.com/ko-toolbox/trafficjam.koplugin.git
 	branch = main
 [submodule "chesspuzzles.koplugin"]
 	path = chesspuzzles.koplugin
-	url = https://github.com/t2ym5u/chesspuzzles.koplugin.git
+	url = https://github.com/ko-toolbox/chesspuzzles.koplugin.git
 	branch = main
 [submodule "klotski.koplugin"]
 	path = klotski.koplugin
-	url = https://github.com/t2ym5u/klotski.koplugin.git
+	url = https://github.com/ko-toolbox/klotski.koplugin.git
 	branch = main
 [submodule "pegsolitaire.koplugin"]
 	path = pegsolitaire.koplugin
-	url = https://github.com/t2ym5u/pegsolitaire.koplugin.git
+	url = https://github.com/ko-toolbox/pegsolitaire.koplugin.git
 	branch = main
 [submodule "mahjong.koplugin"]
 	path = mahjong.koplugin
-	url = https://github.com/t2ym5u/mahjong.koplugin.git
+	url = https://github.com/ko-toolbox/mahjong.koplugin.git
 	branch = main
 [submodule "quickcalc.koplugin"]
 	path = quickcalc.koplugin
-	url = https://github.com/t2ym5u/quickcalc.koplugin.git
+	url = https://github.com/ko-toolbox/quickcalc.koplugin.git
 	branch = main
 [submodule "converter.koplugin"]
 	path = converter.koplugin
-	url = https://github.com/t2ym5u/converter.koplugin.git
+	url = https://github.com/ko-toolbox/converter.koplugin.git
 	branch = main
 [submodule "scoresheet.koplugin"]
 	path = scoresheet.koplugin
-	url = https://github.com/t2ym5u/scoresheet.koplugin.git
+	url = https://github.com/ko-toolbox/scoresheet.koplugin.git
 	branch = main
 [submodule "randomizer.koplugin"]
 	path = randomizer.koplugin
-	url = https://github.com/t2ym5u/randomizer.koplugin.git
+	url = https://github.com/ko-toolbox/randomizer.koplugin.git
 	branch = main
 [submodule "stopwatch.koplugin"]
 	path = stopwatch.koplugin
-	url = https://github.com/t2ym5u/stopwatch.koplugin.git
+	url = https://github.com/ko-toolbox/stopwatch.koplugin.git
 	branch = main
 [submodule "almanac.koplugin"]
 	path = almanac.koplugin
-	url = https://github.com/t2ym5u/almanac.koplugin.git
+	url = https://github.com/ko-toolbox/almanac.koplugin.git
 	branch = main
 [submodule "reference.koplugin"]
 	path = reference.koplugin
-	url = https://github.com/t2ym5u/reference.koplugin.git
+	url = https://github.com/ko-toolbox/reference.koplugin.git
 	branch = main
 [submodule "navalduel.koplugin"]
 	path = navalduel.koplugin
-	url = https://github.com/t2ym5u/navalduel.koplugin.git
+	url = https://github.com/ko-toolbox/navalduel.koplugin.git
 	branch = main
 [submodule "spotdiff.koplugin"]
 	path = spotdiff.koplugin
-	url = https://github.com/t2ym5u/spotdiff.koplugin.git
+	url = https://github.com/ko-toolbox/spotdiff.koplugin.git
 	branch = main
 [submodule "mazeguide.koplugin"]
 	path = mazeguide.koplugin
-	url = https://github.com/t2ym5u/mazeguide.koplugin.git
+	url = https://github.com/ko-toolbox/mazeguide.koplugin.git
 	branch = main
 [submodule "mysteryface.koplugin"]
 	path = mysteryface.koplugin
-	url = https://github.com/t2ym5u/mysteryface.koplugin.git
+	url = https://github.com/ko-toolbox/mysteryface.koplugin.git
 	branch = main
 [submodule "stealthsubs.koplugin"]
 	path = stealthsubs.koplugin
-	url = https://github.com/t2ym5u/stealthsubs.koplugin.git
+	url = https://github.com/ko-toolbox/stealthsubs.koplugin.git
 	branch = main
 [submodule "defuser.koplugin"]
 	path = defuser.koplugin
-	url = https://github.com/t2ym5u/defuser.koplugin.git
+	url = https://github.com/ko-toolbox/defuser.koplugin.git
 	branch = main
 [submodule "letterpyramid.koplugin"]
 	path = letterpyramid.koplugin
-	url = https://github.com/t2ym5u/letterpyramid.koplugin.git
+	url = https://github.com/ko-toolbox/letterpyramid.koplugin.git
 	branch = main
 [submodule "jigsawsudoku.koplugin"]
 	path = jigsawsudoku.koplugin
-	url = https://github.com/t2ym5u/jigsawsudoku.koplugin.git
+	url = https://github.com/ko-toolbox/jigsawsudoku.koplugin.git
 	branch = main
 [submodule "oddevensudoku.koplugin"]
 	path = oddevensudoku.koplugin
-	url = https://github.com/t2ym5u/oddevensudoku.koplugin.git
+	url = https://github.com/ko-toolbox/oddevensudoku.koplugin.git
 	branch = main
 [submodule "dotsudoku.koplugin"]
 	path = dotsudoku.koplugin
-	url = https://github.com/t2ym5u/dotsudoku.koplugin.git
+	url = https://github.com/ko-toolbox/dotsudoku.koplugin.git
 	branch = main
 [submodule "xvsudoku.koplugin"]
 	path = xvsudoku.koplugin
-	url = https://github.com/t2ym5u/xvsudoku.koplugin.git
+	url = https://github.com/ko-toolbox/xvsudoku.koplugin.git
 	branch = main
 [submodule "chinesecheckers.koplugin"]
 	path = chinesecheckers.koplugin
-	url = https://github.com/t2ym5u/chinesecheckers.koplugin.git
+	url = https://github.com/ko-toolbox/chinesecheckers.koplugin.git
 	branch = main
 [submodule "ygame.koplugin"]
 	path = ygame.koplugin
-	url = https://github.com/t2ym5u/ygame.koplugin.git
+	url = https://github.com/ko-toolbox/ygame.koplugin.git
 	branch = main
 [submodule "havannah.koplugin"]
 	path = havannah.koplugin
-	url = https://github.com/t2ym5u/havannah.koplugin.git
+	url = https://github.com/ko-toolbox/havannah.koplugin.git
 	branch = main

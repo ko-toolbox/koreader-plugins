@@ -31,7 +31,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 NAME="${1:-}"
-OWNER="t2ym5u"
+OWNER="ko-toolbox"
 
 if [ -z "$NAME" ]; then
   echo "Usage: $0 <name>" >&2

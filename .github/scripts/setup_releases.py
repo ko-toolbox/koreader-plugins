@@ -128,7 +128,7 @@ def main():
     release_ok = release_skip = release_fail = 0
 
     for p in plugins:
-        repo = f"t2ym5u/{p['dir']}"
+        repo = f"ko-toolbox/{p['dir']}"
         version = p["version"]
         plugin_dir = ROOT / p["dir"]
         print(f"  {repo}  v{version}")
