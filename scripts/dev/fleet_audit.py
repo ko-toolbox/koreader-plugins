@@ -53,7 +53,7 @@ SECRET_RE = re.compile(
     r"(ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|AKIA[0-9A-Z]{16}|"
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[abp]-[A-Za-z0-9-]{10,}|"
     r"(?i:(password|passwd|secret|api_?key|token)\s*=\s*[\"'][^\"'\s]{8,}[\"']))")
-TRUSTED_ACTIONS = ("actions/", "softprops/", "github/")
+TRUSTED_ACTIONS = ("actions/", "softprops/", "github/", "ko-toolbox/")
 # Documented examples, not credentials: ghp_your_token_here, <token>, xxxx...
 PLACEHOLDER_RE = re.compile(r"(?i)your|example|placeholder|<[^>]+>|xxxx")
 
