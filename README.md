@@ -11,30 +11,30 @@ A collection of 128 game and utility plugins for [KOReader](https://koreader.roc
 
 ## Screenshots
 
-<sub>A sample of 14 plugins — see each plugin's own repo for more.</sub>
+<sub>A sample of 14 plugins, games in progress — see each plugin's own repo for more, and the full catalogue with English and French screenshots at <a href="https://ko-toolbox.github.io">ko-toolbox.github.io</a>.</sub>
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/ko-toolbox/2048.koplugin"><img src="images/2048.png" width="160"></a><br><sub>2048</sub></td>
-<td align="center" width="25%"><a href="https://github.com/ko-toolbox/anagram.koplugin"><img src="images/anagram.png" width="160"></a><br><sub>Anagram</sub></td>
-<td align="center" width="25%"><a href="https://github.com/ko-toolbox/arrowsudoku.koplugin"><img src="images/arrow-sudoku.png" width="160"></a><br><sub>Arrow Sudoku</sub></td>
-<td align="center" width="25%"><a href="https://github.com/ko-toolbox/betweenlines.koplugin"><img src="images/between-lines-sudoku.png" width="160"></a><br><sub>Between Lines Sudoku</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/mahjong.koplugin"><img src="images/mahjong.png" width="160"></a><br><sub>Mahjong Solitaire</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/havannah.koplugin"><img src="images/havannah.png" width="160"></a><br><sub>Havannah</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/codewords.koplugin"><img src="images/codewords.png" width="160"></a><br><sub>Code Words</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/netwalk.koplugin"><img src="images/netwalk.png" width="160"></a><br><sub>Net</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/ko-toolbox/binairo.koplugin"><img src="images/binairo.png" width="160"></a><br><sub>Binairo</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/boggle.koplugin"><img src="images/boggle.png" width="160"></a><br><sub>Boggle</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/bridges.koplugin"><img src="images/bridges.png" width="160"></a><br><sub>Bridges</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/cave.koplugin"><img src="images/cave.png" width="160"></a><br><sub>Cave</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/farkle.koplugin"><img src="images/farkle.png" width="160"></a><br><sub>Farkle</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/sudokukiller.koplugin"><img src="images/sudokukiller.png" width="160"></a><br><sub>Killer Sudoku</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/whoami.koplugin"><img src="images/whoami.png" width="160"></a><br><sub>Who Am I?</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/defuser.koplugin"><img src="images/defuser.png" width="160"></a><br><sub>The Defuser</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/ko-toolbox/chess.koplugin"><img src="images/chess.png" width="160"></a><br><sub>Échecs</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/fifteen.koplugin"><img src="images/fifteen-puzzle.png" width="160"></a><br><sub>Fifteen Puzzle</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/fillomino.koplugin"><img src="images/fillomino.png" width="160"></a><br><sub>Fillomino</sub></td>
-<td align="center"><a href="https://github.com/ko-toolbox/futoshiki.koplugin"><img src="images/futoshiki.png" width="160"></a><br><sub>Futoshiki</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/chinesecheckers.koplugin"><img src="images/chinesecheckers.png" width="160"></a><br><sub>Chinese Checkers</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/mosaic.koplugin"><img src="images/mosaic.png" width="160"></a><br><sub>Mosaic</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/spellingbee.koplugin"><img src="images/spellingbee.png" width="160"></a><br><sub>Spelling Bee</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/sokoban.koplugin"><img src="images/sokoban.png" width="160"></a><br><sub>Sokoban</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/ko-toolbox/sudokukiller.koplugin"><img src="images/killer-sudoku.png" width="160"></a><br><sub>Sudoku Killer</sub></td>
-<td></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/liarsdice.koplugin"><img src="images/liarsdice.png" width="160"></a><br><sub>Liar's Dice</sub></td>
+<td align="center" width="25%"><a href="https://github.com/ko-toolbox/ygame.koplugin"><img src="images/ygame.png" width="160"></a><br><sub>Y</sub></td>
 <td></td>
 <td></td>
 </tr>
