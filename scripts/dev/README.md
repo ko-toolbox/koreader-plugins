@@ -13,6 +13,7 @@ documents the tools it relies on.
 | `time_scale.lua` | loaded by `run_specs.sh` when `SPEC_TIME_FACTOR` is set: scales `os.clock()` for slower machines (CI) | no |
 | `check_lua.sh` (+ `/.luacheckrc`) | luacheck: syntax, unreachable code, a field set twice; `--report` adds unused/shadowed variables | no |
 | `render_screen.lua` | headless render of a game screen to PNG | no |
+| `render_screenshots.sh` | every plugin's README screenshot, EN + FR, from `scenes/` | `--write` copies into `<plugin>/images/` (files only, no git) |
 | `startup_cost.lua` | heap/time each plugin costs at KOReader startup | no |
 | `open_close_probe.lua` | open / new game / close / reopen smoke test + memory retained after close | no |
 | `realinstall_test.sh` (+ `.lua`, `make_stale_plugin.sh`) | real (non-symlinked) install, every game opened through every entry point, optional stale plugin | no (scratch dir only) |
@@ -169,6 +170,30 @@ RENDER_DPI=300 scripts/dev/kolua.sh render_screen.lua sudoku /tmp/s.png 1264 168
 When the screen's API is too specific for one-liners (whole scripted games,
 fake progress), copy `render_screen.lua` next to your work and edit the
 middle section. `headless.lua` keeps the boilerplate out of it.
+
+### render_screenshots.sh: every README screenshot, EN and FR
+
+```bash
+scripts/dev/render_screenshots.sh                     # preview into $WORK/screenshots/
+scripts/dev/render_screenshots.sh --write             # update <plugin>/images/
+scripts/dev/render_screenshots.sh --write sudoku chess
+```
+
+- One recipe per plugin, shared by both languages: `scenes/<id>.lua` when it
+  exists (a game in progress), else the start screen. 1080x1440, 300 dpi,
+  `SEED=7`, so a re-run gives the same files.
+- Writes `<name>.png` (English) and `<name>_fr.png` (French), `<name>` being
+  the first `images/*.png` the plugin's README shows. Other files in
+  `images/` (fifteen's pictures, solitaire's variants) are left alone.
+- Skips the plugins whose image is made by hand: the tools with no game
+  screen (bookdrop, dashboard, opdsdir, pluginmanager), and textadventure
+  unless `STORY=/path/to/Advent.z5` is set.
+- Look at the preview before `--write`, then rebuild the site
+  (`python3 build.py` in `ko-toolbox.github.io`).
+- A scene that changes the screen must stay deterministic: no clock. When
+  plugin code reseeds from the clock, work around it in the scene: anagram's
+  board reseeds at load (the scene calls `math.randomseed(7)` again),
+  magnets' `onNewGame` does (the scene calls `_generate()` instead).
 
 ### startup_cost.lua
 

@@ -191,6 +191,13 @@
   path for `render_screen.lua` lands there, or nowhere if that folder does
   not exist, and the tool still prints "ok". Pass absolute paths
   (2026-11-30: four README screenshots were missing until regenerated).
+- `render_screen.lua` rebuilds the layout after a scene runs, which resets
+  the status line: a hint message set by the scene disappears. Scenes that
+  show one (chesspuzzles, detective, klotski, mosaic, sokoban) wrap
+  `scr.buildLayout` to put it back.
+- `kolua.sh` picks the first `koreader-emulator-*` dir. Old builds lose their
+  `luajit` when `base/build` is cleaned (2026-12-15: all three were broken):
+  set `KOREADER_EMU` to the current one, or rebuild with `./kodev build`.
 
 ## UI on e-ink
 
