@@ -177,6 +177,24 @@ gh api -X PUT "repos/ko-toolbox/<name>.koplugin/branches/<branch>/protection" \
 EOF
 ```
 
+### Tags, Actions, security (since 2026-12-15)
+
+- **Release tags**: every public repo has a ruleset "Protect release tags"
+  (`refs/tags/v*`: no deletion, no update). Creating a tag stays allowed, so
+  releases work; organisation admins can bypass it on purpose to redo a tag.
+  Organisation-wide rulesets need the paid Team plan, hence one per repo.
+  For a new repo: `gh api -X POST repos/ko-toolbox/<repo>/rulesets --input`
+  the JSON of an existing one (`gh api repos/ko-toolbox/2048.koplugin/rulesets/<id>`).
+- **Actions policy** (organisation): GitHub-owned actions, the organisation's
+  own workflows, and `leafo/gh-actions-lua`, `leafo/gh-actions-luarocks`
+  only. A new third-party action must be added there first, or its workflow
+  fails. Default workflow token: read-only.
+- **Secret scanning and push protection** on every public repo (also the
+  default for new ones); **private vulnerability reporting** on, as
+  `SECURITY.md` (ko-toolbox/.github) promises.
+- `scripts/dev/fleet_audit.py` checks the protections, the tag ruleset and
+  secret scanning.
+
 ## Forks (checkers)
 
 - `origin` is `ko-toolbox/checkers.koplugin` and `upstream` is kbarni (it was

@@ -22,7 +22,7 @@ Checks each manifest.json plugin (and the shared libs where it applies):
              the default branch did not fail.
   github     (online) not archived, description, homepage, koreader-plugin and
              koreader-plugins topics, license detected by GitHub, default branch
-             protected against force-push and deletion.
+             protected against force-push and deletion, active ruleset on v* tags.
   site       the site lists every plugin at the manifest's version (live page
              online, ../ko-toolbox.github.io/index.html offline).
   security   no credentials in tracked files; workflows: explicit permissions, no
@@ -234,6 +234,7 @@ GQL = """query($q: String!) { search(query: $q, type: REPOSITORY, first: 100%s) 
     licenseInfo { spdxId } repositoryTopics(first: 30) { nodes { topic { name } } }
     defaultBranchRef { name target { oid } }
     branchProtectionRules(first: 10) { nodes { pattern allowsForcePushes allowsDeletions } }
+    rulesets(first: 10) { nodes { name target enforcement } }
     latestRelease { tagName releaseAssets(first: 10) { nodes { name } } } } } } }"""
 
 
@@ -281,6 +282,8 @@ def check_github(p, gh, r, local_head):
         r.fail("github", f"default branch {branch} not protected (docs/dev/RELEASE.md: Branch protection)")
     elif rules[0]["allowsForcePushes"] or rules[0]["allowsDeletions"]:
         r.fail("github", f"protection of {branch} allows force-push or deletion")
+    if not any(x["target"] == "TAG" and x["enforcement"] == "ACTIVE" for x in n["rulesets"]["nodes"]):
+        r.fail("github", "no active tag ruleset (v* tags can be moved or deleted)")
     if not (n["licenseInfo"] or {}).get("spdxId", "").startswith("GPL"):
         r.warn("github", f"license not detected as GPL ({(n['licenseInfo'] or {}).get('spdxId')})")
     head = (n["defaultBranchRef"] or {}).get("target", {}).get("oid")
