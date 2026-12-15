@@ -28,8 +28,9 @@ This is how the fleet fits together. Read it before changing anything shared.
   or devices keep the old table.
 - `dist/*.zip` is built by `scripts/build_release.sh`. It is gitignored, so add
   the zips with `git add -f`.
-- The release CI in each plugin repo (`release.yml`, copied from
-  `.github/workflows/release-plugin.yml`) creates a GitHub release on push.
+- The CI of each plugin repo (`release.yml`, a call to the shared workflow in
+  `ko-toolbox/.github`) runs the specs, then creates a GitHub release when
+  `_meta.lua` has a new version (`docs/dev/RELEASE.md` § CI and community files).
 
 ## Plugin anatomy (game-common based)
 

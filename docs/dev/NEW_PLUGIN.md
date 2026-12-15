@@ -1,7 +1,11 @@
 # Writing a new plugin: checklist
 
-Start from an existing plugin of the same kind (the old `_skeleton` template
-fell behind the fleet and was deleted on 2026-12-09).
+Start from the template: `scripts/new_plugin.sh --scaffold <id> "<Display name>"`
+copies `ko-toolbox/koplugin-template` (a small working game with the fleet
+structure, specs and the shared CI) into `<id>.koplugin/`, identity renamed.
+Its own CI runs its specs against the current game-common, so it does not fall
+behind the fleet like the old `_skeleton` did (deleted on 2026-12-09). For the
+game itself, borrow from an existing plugin of the same kind:
 
 | Kind | Good reference |
 |---|---|
@@ -52,7 +56,8 @@ fell behind the fleet and was deleted on 2026-12-09).
       {text="large", lines="thick", controls="left"})'`). Grid lines come
       from `Size.line.*` read in `paintTo` or `self:lineWidth(w)`.
 - [ ] `_meta.lua` (no `name`), `CHANGELOG.md`, `README.md` in fleet style with
-      `images/<id>.png`, `LICENSE`, `CONTRIBUTING.md`, `.busted`.
+      `images/<id>.png`, `LICENSE`, `.busted` (no `CONTRIBUTING.md` or issue
+      templates: the organisation's apply).
 - [ ] README badges: `scripts/dev/readme_badges.py --write <id>`; then
   `scripts/dev/fleet_audit.py --only <id>` passes.
 - [ ] Category in `.github/scripts/categories.json`; utilities also go in

@@ -8,7 +8,7 @@
 Badges: release CI status (release.yml), latest release, license. The line goes
 right after the first "# ..." line; a README that already has the CI badge is
 left alone. Then commit and push each plugin (with its GO), e.g. through a loop
-like scripts/sync_community_files.sh does. scripts/dev/fleet_audit.py warns about
+like scripts/sync_workflow.sh does. scripts/dev/fleet_audit.py warns about
 a README without the badge.
 """
 import argparse

@@ -4,7 +4,14 @@
 # regenerate manifest.json.
 #
 # Usage:
-#   ./scripts/new_plugin.sh <name>
+#   ./scripts/new_plugin.sh --scaffold <name> "<Display name>"   # step 1: local dir from the template
+#   ./scripts/new_plugin.sh <name>                                # step 2: publish it (below)
+#
+# --scaffold copies ko-toolbox/koplugin-template (a small working game with the
+# fleet structure, specs and the shared CI) into <name>.koplugin/ as a plain
+# directory, with the plugin's identity renamed (main.lua name, menu text and
+# class, _meta.lua, title bar, translations key). Local only: no GitHub action.
+# Then write the game, and run step 2.
 #
 # Prerequisites:
 #   - <name>.koplugin/ must already exist at the monorepo root as a PLAIN
@@ -30,6 +37,44 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+
+if [ "${1:-}" = "--scaffold" ]; then
+  NAME="${2:-}"; DISPLAY="${3:-}"
+  if [ -z "$NAME" ] || [ -z "$DISPLAY" ]; then
+    echo "Usage: $0 --scaffold <name> \"<Display name>\"" >&2; exit 1
+  fi
+  DEST="$ROOT/${NAME}.koplugin"
+  [ -e "$DEST" ] && { echo "Error: $DEST already exists." >&2; exit 1; }
+  TMP="$(mktemp -d)"
+  git clone -q --depth 1 https://github.com/ko-toolbox/koplugin-template "$TMP/t"
+  rm -rf "$TMP/t/.git"
+  mv "$TMP/t" "$DEST"
+  rmdir "$TMP"
+  NAME="$NAME" DISPLAY="$DISPLAY" DEST="$DEST" python3 - <<'PY'
+import os, re
+from pathlib import Path
+name, display, dest = os.environ["NAME"], os.environ["DISPLAY"], Path(os.environ["DEST"])
+cls = "".join(w[:1].upper() + w[1:] for w in re.split(r"[^A-Za-z0-9]+", display) if w) + "Plugin"
+def sub(f, pairs):
+    p = dest / f
+    t = p.read_text(encoding="utf-8")
+    for a, b in pairs:
+        if a not in t:
+            raise SystemExit(f"template changed: '{a}' not found in {f}")
+        t = t.replace(a, b)
+    p.write_text(t, encoding="utf-8")
+sub("main.lua", [('name      = "example"', f'name      = "{name}"'), ('_("Example")', f'_("{display}")'),
+                 ("ExamplePlugin", cls)])
+sub("_meta.lua", [('_("Example")', f'_("{display}")'), ('version     = "0.1.0"', 'version     = "0.1.0"')])
+sub("screen.lua", [('_("Example")', f'_("{display}")')])
+sub("i18n_fr.lua", [('["Example"]', f'["{display}"]')])
+sub("README.md", [("# koplugin-template", f"# {name}.koplugin")])
+PY
+  echo "Created ${NAME}.koplugin from the template (local only)."
+  echo "Next: write the game, its specs, i18n_fr.lua (translate \"$DISPLAY\"), README and CHANGELOG,"
+  echo "then: scripts/dev/run_specs.sh $NAME && $0 $NAME"
+  exit 0
+fi
 NAME="${1:-}"
 OWNER="ko-toolbox"
 

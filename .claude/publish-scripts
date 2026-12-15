@@ -2,7 +2,6 @@
 # one extended regex per line; a match makes Claude Code ask before running the command.
 scripts/bump_versions\.sh
 scripts/sync_workflow\.sh
-scripts/sync_community_files\.sh
 scripts/trigger_packages\.sh
 scripts/new_plugin\.sh
 release_dirty_plugins\.py.*--apply

@@ -79,8 +79,7 @@ python3 .github/scripts/update_manifest.py   # again: picks up the new zip hashe
 | `scripts/check_sudoku_common_drift.sh` | Verify each sudoku variant still reaches `sudoku-common/` through a committed symlink, rather than a copy that can drift |
 | `scripts/link_plugins.sh` | Symlink plugins into a local KOReader install for development |
 | `scripts/new_plugin.sh` | Onboard a new plugin: create its GitHub repo, register the submodule, wire up CI |
-| `scripts/sync_workflow.sh` | Sync the CI workflow template to all submodules |
-| `scripts/sync_community_files.sh` | Sync issue/PR templates + CONTRIBUTING.md to all submodules |
+| `scripts/sync_workflow.sh` | Sync the CI caller (`.github/workflows/release-plugin.yml`) to all submodules; the CI itself lives in `ko-toolbox/.github` |
 | `scripts/trigger_packages.sh` | Trigger GHCR package publishing on all plugin repos |
 
 ## Keeping shared libraries fresh

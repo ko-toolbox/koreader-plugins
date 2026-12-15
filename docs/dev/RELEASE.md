@@ -67,9 +67,8 @@ repos, archive or delete. A GO for one batch does not cover the next.
    pushes, registers the submodule, and regenerates the manifest.
 4. Set the topic with
    `gh api -X PUT repos/ko-toolbox/<id>.koplugin/topics -f "names[]=koreader-plugins"`.
-   Set branch protection (§ GitHub conventions below), then run
-   `./scripts/sync_community_files.sh`. `new_plugin.sh` does not add the
-   topic yet.
+   Set branch protection (§ GitHub conventions below). `new_plugin.sh` does
+   not add the topic yet. Community files come from the organisation (below).
 5. Set `raw_base_url` in the manifest entry:
    `https://raw.githubusercontent.com/ko-toolbox/<id>.koplugin/main/`.
    update_manifest never sets it.
@@ -89,8 +88,8 @@ repos, archive or delete. A GO for one batch does not cover the next.
    manifest `retired` key, which Plugin Manager uses to offer removal. Then
    run `python3 .github/scripts/update_manifest.py` and
    `./scripts/build_release.sh`.
-3. Also add it to the exclusion lists in `scripts/bump_versions.sh`,
-   `scripts/sync_community_files.sh` and `scripts/sync_workflow.sh`.
+3. Also add it to the exclusion lists in `scripts/bump_versions.sh` and
+   `scripts/sync_workflow.sh`.
 4. `rm dist/<id>.zip` (build_release does not delete stale zips), then run
    `git rm --cached` on it.
 5. Update the plugin counts in `README.md` and `docs/README.md`, remove the
@@ -140,27 +139,35 @@ gh api "users/ko-toolbox/repos?per_page=100&type=owner" --paginate \
   --jq '.[] | "\(.name)\t\(.topics|join(","))"'
 ```
 
-### Community files
+### CI and community files (since 2026-12-15)
 
-Issue templates, a PR template and `CONTRIBUTING.md` are synced from
-`templates/plugin-repo/` by `scripts/sync_community_files.sh`, the same
-pattern as `scripts/sync_workflow.sh` and `.github/workflows/release-plugin.yml`.
-The canonical copy lives at a path that is not "live" for this monorepo:
-GitHub would otherwise treat a root-level `CONTRIBUTING.md` or
-`.github/ISSUE_TEMPLATE/` as this repo's own templates. Edit the files under
-`templates/plugin-repo/`, then run `./scripts/sync_community_files.sh`
-(`--dry-run` first): it pushes to every active plugin repo.
+Nothing is copied into the plugin repos any more, except one small file:
+
+- **CI**: the logic lives in the shared workflow
+  `ko-toolbox/.github/.github/workflows/plugin-release.yml` (specs on every
+  push and pull request, then zip + release + provenance attestation + notes
+  from CHANGELOG.md when `_meta.lua` has a new version; only for
+  `*.koplugin` repos). Each plugin's `.github/workflows/release.yml` only
+  calls it: template `.github/workflows/release-plugin.yml`, synced by
+  `scripts/sync_workflow.sh`. Change the CI in `ko-toolbox/.github`, once.
+- **Community files** (`CONTRIBUTING.md`, issue and PR templates,
+  `SECURITY.md`) are the organisation defaults in `ko-toolbox/.github`:
+  GitHub shows them in every repo that has none of its own. A plugin repo
+  must not carry copies (they would shadow the shared ones).
+- **New plugin**: start from `ko-toolbox/koplugin-template` with
+  `scripts/new_plugin.sh --scaffold <id> "<Name>"`. The template runs its
+  own specs against the current game-common, so it cannot fall behind like
+  the old `_skeleton` did.
 
 ### Branch protection
 
 Each repo's default branch (`main`, or `master` on a handful of older repos:
 check `default_branch` via the API, don't assume) blocks force-push and branch
 deletion. `enforce_admins` is deliberately `false` and there is no
-required-PR or required-status-check rule: `scripts/bump_versions.sh`,
-`sync_workflow.sh` and `sync_community_files.sh` push directly to each default
-branch as the release owner, and the release CI (`release-plugin.yml`) only
-triggers on `push`, never `pull_request`. Requiring a PR or a status check
-would break that automation. Applied with:
+required-PR or required-status-check rule: `scripts/bump_versions.sh` and
+`sync_workflow.sh` push directly to each default branch as the release owner,
+and the release only happens on `push` (a pull request runs the specs only).
+Requiring a PR or a status check would break that automation. Applied with:
 ```bash
 gh api -X PUT "repos/ko-toolbox/<name>.koplugin/branches/<branch>/protection" \
   --input - <<'EOF'

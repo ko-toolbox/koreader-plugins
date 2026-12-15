@@ -15,8 +15,9 @@ Checks each manifest.json plugin (and the shared libs where it applies):
   readme     README.md with a title, the screenshot it shows, its _fr twin, every
              relative image link resolving, no old-owner link, a Release badge.
   images     README screenshots are PNG 1080x1440 (or 1072x1448), 8-bit greyscale.
-  community  LICENSE (GPL-3.0), CONTRIBUTING.md, issue templates, release.yml equal
-             to .github/workflows/release-plugin.yml.
+  community  LICENSE (GPL-3.0); release.yml equal to the caller template
+             .github/workflows/release-plugin.yml; no local CONTRIBUTING.md or
+             issue/PR templates (the organisation's, in ko-toolbox/.github, apply).
   release    (online) latest release = v<version> with <dir>.zip; latest CI run of
              the default branch did not fail.
   github     (online) not archived, description, homepage, koreader-plugin and
@@ -184,17 +185,14 @@ def check_local(p, pointers, gitmodules, template):
     lic = d / "LICENSE"
     if not lic.exists() or "GNU GENERAL PUBLIC LICENSE" not in lic.read_text(encoding="utf-8", errors="ignore")[:200]:
         r.fail("community", "LICENSE missing or not GPL")
-    if not (d / "CONTRIBUTING.md").exists():
-        r.fail("community", "no CONTRIBUTING.md")
-    if not (d / ".github/ISSUE_TEMPLATE").is_dir():
-        r.warn("community", "no issue templates")
-    if not (d / ".github/pull_request_template.md").exists() and not (d / ".github/PULL_REQUEST_TEMPLATE.md").exists():
-        r.warn("community", "no pull request template")
+    for local in ("CONTRIBUTING.md", ".github/ISSUE_TEMPLATE", ".github/PULL_REQUEST_TEMPLATE.md"):
+        if (d / local).exists():
+            r.warn("community", f"local {local} shadows the organisation's (ko-toolbox/.github)")
     wf = d / ".github/workflows/release.yml"
     if not wf.exists():
         r.fail("community", "no .github/workflows/release.yml")
     elif wf.read_text(encoding="utf-8") != template:
-        r.fail("community", "release.yml differs from the template (scripts/sync_workflow.sh)")
+        r.fail("community", "release.yml differs from the caller template (scripts/sync_workflow.sh)")
     # security
     for f in tracked_files(d):
         if f.suffix.lower() in (".png", ".jpg", ".zip", ".ttf", ".otf", ".gz", ".bin", ".z5") or not f.is_file():
