@@ -76,3 +76,6 @@ printf "Skipped (%d):\n" "${#skipped[@]}"
 for x in "${skipped[@]:-}"; do [[ -n "$x" ]] && echo "  $x"; done
 printf "Failed  (%d):\n" "${#failed[@]}"
 for x in "${failed[@]:-}"; do [[ -n "$x" ]] && echo "  $x"; done
+
+# Exit status: 0 when nothing failed (the loops above end on a false test).
+[ "${#failed[@]}" -eq 0 ]
