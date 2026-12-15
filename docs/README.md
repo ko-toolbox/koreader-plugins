@@ -164,7 +164,7 @@ other language, add a `de`, `es`, … key to entries in that file — no plugin 
 
 ### Via Plugin Manager (recommended)
 
-1. Download [`pluginmanager.zip`](https://github.com/t2ym5u/koreader-plugins/raw/master/dist/pluginmanager.zip)
+1. Download [`pluginmanager.zip`](https://github.com/ko-toolbox/koreader-plugins/raw/master/dist/pluginmanager.zip)
 2. Extract into your KOReader `plugins/` directory
 3. Restart KOReader
 4. Open **Plugin Manager** from the menu to browse and install games
@@ -182,7 +182,7 @@ other language, add a `de`, `es`, … key to entries in that file — no plugin 
 Each game lives in its own repository (git submodule). To work on a plugin locally:
 
 ```bash
-git clone --recurse-submodules https://github.com/t2ym5u/koreader-plugins
+git clone --recurse-submodules https://github.com/ko-toolbox/koreader-plugins
 cd koreader-plugins
 ./scripts/build_release.sh <plugin-id>   # build a single plugin
 ./scripts/build_release.sh               # build all plugins

@@ -4,7 +4,8 @@ Status: organisation `ko-toolbox` created (2026-12-14, free plan, owner is admin
 2026-12-14: 140 repos, 0 conflict. The `koreader` fork (no own commit) was deleted on 2026-12-14
 instead of being moved. Pilot done on 2026-12-14: `startmenu.koplugin` transferred
 (still archived), results below. Phase 1 transfers done on 2026-12-14: 138 repos moved, all
-130 manifest URLs answer 200 under `ko-toolbox`. Phase 2 (`koreader-plugins`) not started.
+130 manifest URLs answer 200 under `ko-toolbox`. Phase 2 done on 2026-12-15: `koreader-plugins` transferred (old raw URLs
+still answer 200), Plugin Manager 1.9.1 reads the manifest from `ko-toolbox`.
 
 ## Pilot results (2026-12-14, `startmenu.koplugin`)
 
