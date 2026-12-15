@@ -14,6 +14,8 @@ documents the tools it relies on.
 | `check_lua.sh` (+ `/.luacheckrc`) | luacheck: syntax, unreachable code, a field set twice; `--report` adds unused/shadowed variables | no |
 | `render_screen.lua` | headless render of a game screen to PNG | no |
 | `render_screenshots.sh` | every plugin's README screenshot, EN + FR, from `scenes/` | `--write` copies into `<plugin>/images/` (files only, no git) |
+| `fleet_audit.py` | read-only health check of every plugin: sync, README, images, release, GitHub settings, site, security | no |
+| `readme_badges.py` | CI / version / license badges under each README title | `--write` edits the READMEs (files only, no git) |
 | `startup_cost.lua` | heap/time each plugin costs at KOReader startup | no |
 | `open_close_probe.lua` | open / new game / close / reopen smoke test + memory retained after close | no |
 | `realinstall_test.sh` (+ `.lua`, `make_stale_plugin.sh`) | real (non-symlinked) install, every game opened through every entry point, optional stale plugin | no (scratch dir only) |
@@ -194,6 +196,25 @@ scripts/dev/render_screenshots.sh --write sudoku chess
   plugin code reseeds from the clock, work around it in the scene: anagram's
   board reseeds at load (the scene calls `math.randomseed(7)` again),
   magnets' `onNewGame` does (the scene calls `_generate()` instead).
+
+### fleet_audit.py: is every plugin in order?
+
+```bash
+scripts/dev/fleet_audit.py                # all plugins, local + GitHub (gh)
+scripts/dev/fleet_audit.py --offline      # local checks only
+scripts/dev/fleet_audit.py --only sudoku --verbose
+scripts/dev/fleet_audit.py --json out.json
+```
+
+- Read-only. One line per check family (sync, readme, images, community,
+  release, github, site, security), then the failures; `--verbose` adds the
+  warnings. Exit 1 when something fails.
+- Run it after a release batch, before writing an audit report
+  (`docs/audits/`), or whenever the fleet may have drifted. Fetch the
+  submodules first for an exact ahead/behind (`git submodule foreach git fetch`).
+- The security part lists what to review, it does not prove anything: shell
+  calls must quote their paths, `load`/`loadstring` must never run downloaded
+  text.
 
 ### startup_cost.lua
 

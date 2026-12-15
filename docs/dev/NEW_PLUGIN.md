@@ -53,6 +53,8 @@ fell behind the fleet and was deleted on 2026-12-09).
       from `Size.line.*` read in `paintTo` or `self:lineWidth(w)`.
 - [ ] `_meta.lua` (no `name`), `CHANGELOG.md`, `README.md` in fleet style with
       `images/<id>.png`, `LICENSE`, `CONTRIBUTING.md`, `.busted`.
+- [ ] README badges: `scripts/dev/readme_badges.py --write <id>`; then
+  `scripts/dev/fleet_audit.py --only <id>` passes.
 - [ ] Category in `.github/scripts/categories.json`; utilities also go in
       dashboard `NON_GAME_IDS`. The game also passes `category = "<cat>"`
       to `GamesMenu.add` in `main.lua` (Dashboard and Tools → Games read it
