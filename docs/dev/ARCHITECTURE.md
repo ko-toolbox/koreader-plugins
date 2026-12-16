@@ -112,6 +112,14 @@ Plugins no longer load their screen or data at KOReader startup.
   - The category comes from game_categories.lua.
   - A brand-new plugin that must land in its category on devices running an
     older table passes `category = "party"` to `GamesMenu.add` itself.
+- **Launch by method name:** every game has `:launch()` (opens the game
+  itself, like a Dashboard tile). It is what SimpleUI's custom Quick Actions
+  find: they look for `show`/`open`/`launch`/`onShow`/`onOpen` on the
+  plugin, and our games are not keyed under their own id in `menu_items`.
+  PluginBase provides it; the games not built on PluginBase (the sudoku
+  variants, betweenlines) define it next to their `showGame`. A new game
+  outside PluginBase needs it too; do not add `show`/`open` to a game,
+  SimpleUI would pick them first.
 - **Utilities** (quickcalc, converter, stopwatch, almanac, reference,
   dashboard, pluginmanager, bookdrop, opdsdir) override `addToMainMenu` with
   `menu_items.<id> = { sorting_hint = "tools", … }`, so they appear directly

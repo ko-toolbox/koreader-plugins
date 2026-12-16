@@ -154,3 +154,15 @@
 - **Déjà vérifié par l'agent** : téléchargement réel dans l'émulateur (32 articles, 54 écartés),
   rendus portrait FR et paysage EN regardés, touchers simulés (bouton = synchro + Wi-Fi rendu,
   carte = dossier), 156 specs ; 33 articles en 1 min 38 s sur la Kobo avant le patch.
+
+## T-14 · 2026-12-16 · Lancer un jeu depuis un raccourci SimpleUI
+
+- **Quand** : ⏳ après : publication de game-common > 1.26.1 et des 12 jeux hors PluginBase
+  (sudoku et variantes, betweenlines), et SimpleUI installé
+- **Version** : `launch()` dans `PluginBase` et dans les 12 jeux hors PluginBase
+- **Étapes** : 1. SimpleUI → Raccourcis → créer un raccourci de type « Plugin ». 2. Choisir
+  Sokoban, puis créer un second raccourci pour Sudoku. 3. Toucher chaque raccourci.
+- **Attendu** : les jeux figurent dans la liste des plugins de SimpleUI ; le raccourci ouvre le
+  jeu lui-même (pas le mode à deux lecteurs) ; le menu Outils → Jeux est inchangé.
+- **Déjà vérifié par l'agent** : la recherche de méthode de SimpleUI 3.2.0 trouve `launch` sur
+  un plugin PluginBase (spec `test_plugin_open_spec.lua`) ; specs des 12 jeux modifiés OK.
