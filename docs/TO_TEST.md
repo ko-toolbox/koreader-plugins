@@ -157,9 +157,9 @@
 
 ## T-14 · 2026-12-16 · Lancer un jeu depuis un raccourci SimpleUI
 
-- **Quand** : ⏳ après : publication de game-common > 1.26.1 et des 12 jeux hors PluginBase
-  (sudoku et variantes, betweenlines), et SimpleUI installé
-- **Version** : `launch()` dans `PluginBase` et dans les 12 jeux hors PluginBase
+- **Quand** : ▶ maintenant (après la mise à jour par Plugin Manager), SimpleUI installé
+- **Version** : game-common 1.27.0 (`PluginBase:launch()`), sokoban 1.5.4, sudoku 2.10.3 ;
+  release 958834f
 - **Étapes** : 1. SimpleUI → Raccourcis → créer un raccourci de type « Plugin ». 2. Choisir
   Sokoban, puis créer un second raccourci pour Sudoku. 3. Toucher chaque raccourci.
 - **Attendu** : les jeux figurent dans la liste des plugins de SimpleUI ; le raccourci ouvre le
