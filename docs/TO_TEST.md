@@ -137,3 +137,17 @@
   livres », « Héros et méchants de fiction », « Fables et contes pour enfants », « Grandes
   histoires ».
 - **Déjà vérifié par l'agent** : specs, capture du README refaite en anglais.
+
+## T-13 · 2026-12-16 · Actualités du matin et carte du Dashboard
+
+- **Quand** : ▶ maintenant (après la mise à jour par Plugin Manager)
+- **Version** : dashboard 1.11.0, patch `2-news-downloader-filter.lua`, config franceinfo + France 3
+- **Étapes** : 1. Redémarrer KOReader. 2. Dashboard : carte « Actualités », toucher
+  « Mettre à jour ». 3. Toucher la carte, lire deux articles. 4. Revenir au Dashboard.
+- **Attendu** : le Wi-Fi s'allume puis s'éteint seul ; aucun article météo, vidéo ou chronique
+  radio ; pas de doublon entre rubriques ; le nombre et l'heure de la carte changent ;
+  « Lu aujourd'hui » sous le livre en cours (Statistiques actives) ; « Chercher de nouveaux
+  livres » dans le menu ☰ si BookDrop est configuré.
+- **Déjà vérifié par l'agent** : téléchargement réel dans l'émulateur (32 articles, 54 écartés),
+  rendus portrait FR et paysage EN regardés, touchers simulés (bouton = synchro + Wi-Fi rendu,
+  carte = dossier), 156 specs ; 33 articles en 1 min 38 s sur la Kobo avant le patch.
