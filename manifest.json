@@ -3,7 +3,7 @@
   "updated": "2026-12-16",
   "repo": "ko-toolbox/koreader-plugins",
   "common": {
-    "version": "1.26.1",
+    "version": "1.27.0",
     "dir": "game-common",
     "files": [
       "board_zoom.lua",
@@ -41,7 +41,7 @@
       "daily_seed.lua": "f4ca784169f0523c53a742c543938f81590d1f6e705841d376048f28ec018f53",
       "duo.lua": "b4e3fb0f6ac4548714d6eec34547ccb5d74a828befb9a289e1e84353abbae3d6",
       "game_categories.lua": "5192797dbd1fe7b1cbdcf715b1d48d2426baef996910dd24647704929923ddbf",
-      "game_common_version.lua": "f41acd81b4bd4437334ce2920879d11245569f5315baa055117386e3d8164d7d",
+      "game_common_version.lua": "c9e82a5ff8b8a3c73cbb32376e8a8e47c5e064e1fce33f3c3669cd8b4d243559",
       "game_display.lua": "8f65532721fc7e11600da9a4783b12b3568f2a301903bd06f260aa9612cfdae8",
       "games_menu.lua": "46b35496d17063dd06711920aba107499e25ad04f05d2ce70a4a038d89873040",
       "gen_progress.lua": "6f11379404a7a8596469cb6d4edafec2076f3103da12c9d9134ddac75f347feb",
@@ -56,7 +56,7 @@
       "menu_helper.lua": "25fed87a67c3b05aa130f73aa71078f1c877407128debe6eecc828f8ddcab6c2",
       "module_guard.lua": "36977178870176d124749137829b322e7bf7ad91e512dad0e6aaa71d85100aac",
       "party.lua": "4cef70b8576df0187243e37bc32d1511c785e204a983c832294fbf4e7eb13d5c",
-      "plugin_base.lua": "ddfba98d25d14b4f3828ac4d57df7dabe98afd2ceaf6b4277653afbf23ab9e84",
+      "plugin_base.lua": "2a681cee697207f0fd6c72e7bf67dba771e4a34111ca7ed01285d7267ecfd599",
       "puzzle_stats.lua": "68272699c70d3753041ae7b28cedae2eefe88a61e64f05e37ef87d5d761831a3",
       "score_tracker.lua": "43930349ae8338c052a9cdf77f34b8d9f6e824644e818f668da83d98a2a7eebe",
       "screen_base.lua": "59a05b65defd8cc4b3d6e60ff91745e2d872b391c429210096add53d239611a9",
@@ -148,8 +148,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/2048.koplugin/main/",
       "zip": {
         "path": "dist/2048.zip",
-        "sha256": "83fb75c4a83da242b47b91107d626d11d40bc5128379b241d4803ee566644d1a",
-        "size": 216511
+        "sha256": "9a7717920f19fe23026227781818086a38c3e4d5081825145fb7cba28a5e0abb",
+        "size": 216889
       }
     },
     {
@@ -196,8 +196,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/almanac.koplugin/main/",
       "zip": {
         "path": "dist/almanac.zip",
-        "sha256": "d242ae0fd1357c8155a152d55565fe7f44513fd6cba7c05ee8a90f2d06ddc71c",
-        "size": 316642
+        "sha256": "4beda6db96bf6ca64038298c468635cf37a49486adc7b08784dede6ff9df72d6",
+        "size": 317020
       }
     },
     {
@@ -254,8 +254,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/anagram.koplugin/main/",
       "zip": {
         "path": "dist/anagram.zip",
-        "sha256": "899f2f96da94e1a831a8e3092348c75271f6d1f4ba0d1962b24ea834a3290e07",
-        "size": 346716
+        "sha256": "985f8975c9a6c3e40903fb5f7ae6ab34319b528be668b6da661529d1529bbc99",
+        "size": 347094
       }
     },
     {
@@ -296,8 +296,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/aquarium.koplugin/main/",
       "zip": {
         "path": "dist/aquarium.zip",
-        "sha256": "b5d7e86cd5ca8bbcb1682e68fc7024a70ef4d720b64dd31dbe3879f71e043bf6",
-        "size": 248208
+        "sha256": "2da5d144caaa5c8de22011a9fbc9e83aef8b94ce51ba0eec0c5544c207050387",
+        "size": 248586
       }
     },
     {
@@ -329,7 +329,7 @@
         "board_widget.lua": "08ab4d581f08d004f34ddffe4329e6f80535f35fd7b5f08178596958d7ae896a",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "a64088af1128f9145d575e1abc37556b7de75518667d3f09e23bc0fb6e127a67",
-        "main.lua": "bae842fb889a57604bf3d88c1968ad262c4b73e0016cb3341ac30d32dce51644",
+        "main.lua": "9545107f0dabb8a4f7f3af2067a4e9d5e3f3b401e1494d4ed69cc409d24ae687",
         "screen.lua": "7df992cd76f09629de3c11ca28862b10e70900a3a15bf1acd639dcef9aa78a4e",
         "images/arrow-sudoku.png": "85bc66b357c465029fb0dc9fff02c601ea94f25bcf2953fece452bac960b50a5",
         "images/arrow-sudoku_fr.png": "a5f3738ea7a957f5d305d1a665d56607f1b6ab2a8e4f921109b4a68cf8f616bc"
@@ -338,8 +338,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/arrowsudoku.koplugin/main/",
       "zip": {
         "path": "dist/arrowsudoku.zip",
-        "sha256": "af4d2e8c61939a3dae69f3d2bd5b3d04d9042dedad3bea144a06cf0082a61fda",
-        "size": 254603
+        "sha256": "c44e5481115b25d88ebe94a6c13ee00ea412a41f7a18d071a96ecf9c91882ab9",
+        "size": 254687
       }
     },
     {
@@ -378,8 +378,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/awale.koplugin/main/",
       "zip": {
         "path": "dist/awale.zip",
-        "sha256": "8acdddebd1725b536b7a31aaddecb1bab5ca19881584226f7e848caf9e943b67",
-        "size": 234475
+        "sha256": "520b7ae74b03913cc1abd393885200dd4015298af2daa153cefeb15b5bc9457e",
+        "size": 234853
       }
     },
     {
@@ -418,8 +418,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/backgammon.koplugin/main/",
       "zip": {
         "path": "dist/backgammon.zip",
-        "sha256": "db4ff4990a8b608e8b0c56c9186654db16dcc804e68cb821bf43be9afac91254",
-        "size": 239030
+        "sha256": "c67ce53296884b14e500e5915cc5f68d9437de34861653ef0f0538bd7bd0f6bd",
+        "size": 239408
       }
     },
     {
@@ -458,8 +458,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/balance.koplugin/main/",
       "zip": {
         "path": "dist/balance.zip",
-        "sha256": "b1041fe36bf256e7f16c36dc4c5a26616fa45412d285cc49f22e2fb59c549182",
-        "size": 246739
+        "sha256": "65c2a06d29b01dd8dbc09c4e0c376b47db42975d4108165a8dec06ae87824afc",
+        "size": 247117
       }
     },
     {
@@ -500,8 +500,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/battleship.koplugin/main/",
       "zip": {
         "path": "dist/battleship.zip",
-        "sha256": "4b3cba2eb29e5ea2392a7ac10d218cec72f1dce733a476247598f1b72a554673",
-        "size": 244910
+        "sha256": "989e811653c33cc64c72227e819d8bb0e22eb7d7b1ca6c37f5403d9821ea9657",
+        "size": 245288
       }
     },
     {
@@ -533,7 +533,7 @@
         "board_widget.lua": "85643006b0af1accd4b21e200b08edd34f8ca5e030247dabd09978072cee559a",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "23859da2f0f5421649634d092fead55dc0924f1432398f8ee1ff8a67b985f98c",
-        "main.lua": "97e02a7f56452e69b7ca4528a43fd32a6992bedf72c5bbb4c971ec42e1a2efbe",
+        "main.lua": "c35d3ed5e34d16ab8df3ed1a1d8b9a49d4b42ac66e90a6b1d12f3f55ae47f4dc",
         "screen.lua": "78eede7b22d6cb200b9e661b966e0e0b08e9e8a9409408881fa114163cca626d",
         "images/between-lines-sudoku.png": "510ef7958414bfbc85a2cf37c91d7fd6037e92ca854f222172ad267ac390b862",
         "images/between-lines-sudoku_fr.png": "22f6e04395ed8ad56e2d30d2a7a487f3b58fed3d72fab321f5a10cd6653f2c8c"
@@ -542,8 +542,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/betweenlines.koplugin/main/",
       "zip": {
         "path": "dist/betweenlines.zip",
-        "sha256": "a85d0bf437fb18600a4f3b477f4b12066d98750cf3e559c66ed78ead44e4e781",
-        "size": 253992
+        "sha256": "5b4a81c3ce9cba93470ef0049486bf48cd68e11e6b9c94040367ba2bf8430042",
+        "size": 254076
       }
     },
     {
@@ -582,8 +582,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/binairo.koplugin/main/",
       "zip": {
         "path": "dist/binairo.zip",
-        "sha256": "ba09cf360b64b9a2cfbdc477d47e3d30626b6c7a82dbdf6cc80c87a9ccbf4191",
-        "size": 255302
+        "sha256": "3b4ae9b9650d041aacfb335da7420d97bc1e764718be63cfb5cbdce381c5eb58",
+        "size": 255680
       }
     },
     {
@@ -634,8 +634,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/boggle.koplugin/main/",
       "zip": {
         "path": "dist/boggle.zip",
-        "sha256": "d89cf7f7e9687887acc8e4c19e8673c3ca0f86dc0611160facf9566e0b6de4a2",
-        "size": 934781
+        "sha256": "2c7e4ada04b492d94b4dff9c8aeffbd9dd079960dd9d5b1e44a1c85efff44819",
+        "size": 935159
       }
     },
     {
@@ -673,7 +673,7 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/bookdrop.koplugin/main/",
       "zip": {
         "path": "dist/bookdrop.zip",
-        "sha256": "8c95d41d97d7acc6b2b320a758dda6fd2ecca46e2170d7e9492131e1ab65f430",
+        "sha256": "79ca4f939f65d2cf51de4e160c1165d5439ab8cec13d92df36c12a50c41d07e7",
         "size": 77516
       }
     },
@@ -713,8 +713,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/bridges.koplugin/main/",
       "zip": {
         "path": "dist/bridges.zip",
-        "sha256": "1f35ae6fdb35aea8ff74c4d33ea8e93f5b517e86e7e7717fcd6e34883963aef4",
-        "size": 241477
+        "sha256": "df067ba64392f6e390431e51a199dff2570e567408fcb3cd365a78c565e5d525",
+        "size": 241855
       }
     },
     {
@@ -757,8 +757,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/categories.koplugin/main/",
       "zip": {
         "path": "dist/categories.zip",
-        "sha256": "a634232b55b437e8f15370a2093baca4182c241b5b17e8d1db00a69664519bdb",
-        "size": 366993
+        "sha256": "72fddb24d5d2d7a14462d9275dcf31e758e281014bced6f05e434eb940b1acca",
+        "size": 367371
       }
     },
     {
@@ -797,8 +797,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/cave.koplugin/main/",
       "zip": {
         "path": "dist/cave.zip",
-        "sha256": "712d3faaeb18a66da0ae5b137a38b505939736d806e97dce9ef2bac47458abcb",
-        "size": 253664
+        "sha256": "2b5ff457ecb95d9c15b7ed60958e4b2a38da93f36e1703b3770c9e12d5c0a099",
+        "size": 254042
       }
     },
     {
@@ -841,8 +841,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/checkers.koplugin/main/",
       "zip": {
         "path": "dist/checkers.zip",
-        "sha256": "63b2455c2e4bf0d95f2a7472ddcc9d964708c1a19fbd53c1ee511c50464f798a",
-        "size": 246731
+        "sha256": "e42e5250d47d5278a9eab447c02fddc065840c7dea46842be11145241adeed47",
+        "size": 247109
       }
     },
     {
@@ -917,8 +917,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/chess.koplugin/main/",
       "zip": {
         "path": "dist/chess.zip",
-        "sha256": "a98866cbba531a558521a651e5eb2f8bcb4e6fc071283c0f26e510bc41fc6058",
-        "size": 363794
+        "sha256": "9ea4600683a08d9e3013a0e1c3bc44dfc8b6f88d08c498ffe7ef3b47110edd8e",
+        "size": 364172
       }
     },
     {
@@ -1003,8 +1003,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/chesspuzzles.koplugin/main/",
       "zip": {
         "path": "dist/chesspuzzles.zip",
-        "sha256": "6017075cbdd83d4491a4cc06c014eb49e01d1479e81d173fc8af679f6459e100",
-        "size": 769408
+        "sha256": "537bbe15eb79f23e41e193f9887be991b69f0f0c3839a6bdf3e650dc763e65fc",
+        "size": 769786
       }
     },
     {
@@ -1045,8 +1045,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/chinesecheckers.koplugin/main/",
       "zip": {
         "path": "dist/chinesecheckers.zip",
-        "sha256": "e263a888dcca962cd5cb8f5d2d519406163472635eb51693b002654c328ea4c6",
-        "size": 270173
+        "sha256": "f2dc6ca9dd7508669e687828501895d6fd1bff41becbbeb6ac5430a38b14aad5",
+        "size": 270551
       }
     },
     {
@@ -1117,8 +1117,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/codewords.koplugin/main/",
       "zip": {
         "path": "dist/codewords.zip",
-        "sha256": "0e1363fd31b10f9e45bb38c63f99122e5420e44e39743a4e256f7074b6aea138",
-        "size": 364013
+        "sha256": "82f8b1a871dd8a2ed7caaa10bb05836073db4ea74cf96dad5137dc1d9fc81254",
+        "size": 364391
       }
     },
     {
@@ -1157,8 +1157,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/colornonogram.koplugin/main/",
       "zip": {
         "path": "dist/colornonogram.zip",
-        "sha256": "ffb8793eb16cf6729eb84dd81993a7b3a37ac06471e08e8a70cecdebd5086824",
-        "size": 246297
+        "sha256": "2d39962fcb41c2c601ff2192a0de13b05cf4fa5138e16346fbd5ad479fab3d72",
+        "size": 246675
       }
     },
     {
@@ -1197,8 +1197,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/connect4.koplugin/main/",
       "zip": {
         "path": "dist/connect4.zip",
-        "sha256": "a92c0ec6f5452c54f841fa3f8d200b6ed1612f1e10352e8be3c87edec34c00a2",
-        "size": 220615
+        "sha256": "b9ba240629673fba0c3d1eec41f0b891a27122bfb9fdfb32ab9eb68d88ce299b",
+        "size": 220993
       }
     },
     {
@@ -1249,8 +1249,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/converter.koplugin/main/",
       "zip": {
         "path": "dist/converter.zip",
-        "sha256": "24faefabbf9e5ab0ebd18f0444c2178568c3e52c71a10c6000ca42a93fa91d6b",
-        "size": 316233
+        "sha256": "0c74c7069484e5d7a6519b5dc4e5e2cc79c5aa249e3a29304f30d449dc6a9c5e",
+        "size": 316611
       }
     },
     {
@@ -1293,8 +1293,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/cryptogram.koplugin/main/",
       "zip": {
         "path": "dist/cryptogram.zip",
-        "sha256": "74f2ad8ec12fdc018da3fa960c97d148620b94f833baa55465997283de6106d1",
-        "size": 283610
+        "sha256": "fe3d42665a366f1b6ab4e6259fdb4a0ca98c1b646da34c91ac74c44c01af2702",
+        "size": 283988
       }
     },
     {
@@ -1308,7 +1308,7 @@
         "de": "Startbildschirm: weiterlesen, ein Spiel fortsetzen, Tagesaufgabe, deine Spiele und Statistiken."
       },
       "category": "tools",
-      "version": "1.11.0",
+      "version": "1.12.0",
       "files": [
         "_meta.lua",
         "all_games_screen.lua",
@@ -1322,23 +1322,25 @@
         "layout.lua",
         "main.lua",
         "news.lua",
+        "reading.lua",
         "startup.lua",
         "widgets.lua",
         "images/dashboard.png"
       ],
       "sha256": {
-        "_meta.lua": "228476c01a36539e72a8cce7fe6b3450bbd28e5e22cc893a0cfa5c2da8c871d2",
+        "_meta.lua": "ca8fe4477f3d55cf8457f4b4c6bb0984af56108dd0d8e9897074e5fe1eb2871e",
         "all_games_screen.lua": "997c7ec909c8a13ccd333f169a40e48dc78902fe244213f16877bb156126a75e",
         "books.lua": "2fdb11402b83a357b4cdc7c8990894df77d26bc442ac8ce99a6616fba167fa1e",
         "daily.lua": "b39bf97dc1ec5b1cc3e494e6dab8eab7adbf059d67311502d5b2fbc923886533",
         "format.lua": "7d61395004b8431873861da944f36d636bd2b274eac2dc7a31dd731616077a1c",
         "games.lua": "9fc3af6786011db03a3b86dd2d14efc29e49dea3ccad4e61bcd58f7913353408",
         "games_screen.lua": "2bc113cbc7de26cb2f2a87d991d10aaed6e482868f406fded2ee77c64ca84dbe",
-        "home_screen.lua": "566a0a60896834e4df3600eff952e7f221065ed1a48986508282d167011b250b",
-        "i18n_fr.lua": "5cbf81a179a533cb762d96727e3325e0d701b1d06d3762b6945919ebf314d253",
+        "home_screen.lua": "28c84d58084c9cc6b0d7c574d552cc96aa1fdd52dda7c76db59939f63173a601",
+        "i18n_fr.lua": "9e9a5794b34f917bacad683f9d6050b62351cb46a635ee260da434be8afbc399",
         "layout.lua": "b648ba16a989f6c9a8fc726aae69495fb8f5f713e9b889ecb7764aa96b7bd53a",
-        "main.lua": "2c4d77aa6f2e3e58078501da764ca846da0180972a02a447483b7bed6322b63c",
+        "main.lua": "847e5973b3249bb85a4a56b78807528a60b1259d8b6bb030be96267d010752a1",
         "news.lua": "ff2391cbecaf2163e5123cf4c3d8f982ce8462f7f7fb6faf2443bff3b1f2ac78",
+        "reading.lua": "5268ad8847d0d5dbd7db82ab646742a05cac44234a995105588b28d23062b7b0",
         "startup.lua": "0b2ec1974e6c94459ecd47e03a17dab663c397b551c1abeef1ea6e50aa00f926",
         "widgets.lua": "d723843196d462d5f7e2fbcdd96f7709f6f66ee05d609ceb5b5b63a4fe350b31",
         "images/dashboard.png": "9bd9c3118fcdc696079b35c84aafe091fcc9cf0819ad799e1a60a06fb191d7f5"
@@ -1347,8 +1349,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/dashboard.koplugin/main/",
       "zip": {
         "path": "dist/dashboard.zip",
-        "sha256": "3edce3f1b36d764e28cb85bb7bf9c631ec3d609a115048827a6289ec34239dd9",
-        "size": 283859
+        "sha256": "179a32c29030395f3d41e325a7e7b816fe2c0a195d577b67079c3e32f3ad0f19",
+        "size": 287327
       }
     },
     {
@@ -1389,8 +1391,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/defuser.koplugin/main/",
       "zip": {
         "path": "dist/defuser.zip",
-        "sha256": "8380e5ddd8408ac883ced69c8beef2cffc9a4338bdb1b46a330d52d07cda5dc9",
-        "size": 245467
+        "sha256": "de8d80d5ed6423ca40a8ce5a72f06f7490d24ba1f20dded335149f99d9064f29",
+        "size": 245845
       }
     },
     {
@@ -1441,8 +1443,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/detective.koplugin/main/",
       "zip": {
         "path": "dist/detective.zip",
-        "sha256": "b9fc58a69c5e382a252d53cfadb428b65a4890b43abc9733f922c4e36169a3bc",
-        "size": 333842
+        "sha256": "76c29e70d111547ec73a8a16b26597f90c05ee8fc57af54338248123949b8bcc",
+        "size": 334220
       }
     },
     {
@@ -1481,8 +1483,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/dice.koplugin/main/",
       "zip": {
         "path": "dist/dice.zip",
-        "sha256": "a0185a9a4c3ec2f7e57cd3e62f0798b2def1734134fde8dc7b63d985d705106a",
-        "size": 214357
+        "sha256": "0a0b4f0b8800f36929d1931e2609e71ff50c4a887e947a68b770f1476918bb63",
+        "size": 214735
       }
     },
     {
@@ -1523,8 +1525,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/dominosa.koplugin/main/",
       "zip": {
         "path": "dist/dominosa.zip",
-        "sha256": "182ac271227fb062aa2eb6c16ae2645c5be131737fa13bd4cf138a546259fc64",
-        "size": 284249
+        "sha256": "1d1be66384801b319a0e8704c8a3b0edfa1da001be63d9ef8b9a82ed8aa728d3",
+        "size": 284627
       }
     },
     {
@@ -1565,8 +1567,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/dotsandboxes.koplugin/main/",
       "zip": {
         "path": "dist/dotsandboxes.zip",
-        "sha256": "291214097ba080eba97fb26b941c9b6d67320a54ccf143be6e017d0c8569cdca",
-        "size": 226185
+        "sha256": "7d6ef577a91984dcb8464bd20d08e3383be9d160babc7bc113a17e6a1da97ce4",
+        "size": 226563
       }
     },
     {
@@ -1598,7 +1600,7 @@
         "board_widget.lua": "7ad6e9d127bba342e6be02105eada2d2bd4e5d931dbaefa6252e829962298c7e",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "d8d3f57dc79ff661ff6697f8ede25345d296d0e314b1d2e02b1b3bd00a9b641a",
-        "main.lua": "163ace9a4406f2d56a813b7abe171e9b695727363404c09930f112ea9bb49f28",
+        "main.lua": "6eaf15af61cbe4801bf137a39b9cf84c596d7094596b872d3ca8788655a23e4a",
         "screen.lua": "437c89dde2436b53282db0950399b851850047bc8120cb94ef2ce5dbc9b082f1",
         "images/dotsudoku.png": "02061c1c7b0631cf1e398e3cbe88067090f8144cd5ddbfc5982e09c1fc79f1d5",
         "images/dotsudoku_fr.png": "cc02ae33e35b12f93de7b58b5321ef136ddbd7994e6b9f13b92782ec8142ee2b"
@@ -1607,8 +1609,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/dotsudoku.koplugin/main/",
       "zip": {
         "path": "dist/dotsudoku.zip",
-        "sha256": "7feeb995240aea6e9c2c7c48eab03a37869dc1168ae03cce814998b9fb1d7915",
-        "size": 242942
+        "sha256": "a0678256bd2a71c8e8e714a6b00b33173a244ad468fa35b8e5cd25986e73dc9a",
+        "size": 243025
       }
     },
     {
@@ -1681,8 +1683,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/estimation.koplugin/main/",
       "zip": {
         "path": "dist/estimation.zip",
-        "sha256": "0e837cdc49429cee2449e1a4be5ce6e722fdd62c645179728f2cdbd7d81b0303",
-        "size": 381914
+        "sha256": "2f7921baf89c82b52e16b41479e7cdfcf2527b24fcb803e52fba6bbc0aa41390",
+        "size": 382292
       }
     },
     {
@@ -1723,8 +1725,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/farkle.koplugin/main/",
       "zip": {
         "path": "dist/farkle.zip",
-        "sha256": "2bf70a6766ac9f458ba15edcdf2d37e7413e1fbeb54be1462fdb10a8286c1753",
-        "size": 258259
+        "sha256": "f0d37293e2c0fc08d154ae344925b91ef33160ce655f0da466f17b2fe84acb63",
+        "size": 258637
       }
     },
     {
@@ -1805,8 +1807,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/fifteen.koplugin/main/",
       "zip": {
         "path": "dist/fifteen.zip",
-        "sha256": "6a44f40918bce2574fca56ed2a2366d7d13f79e1aa800192c39c6cbb57e94a78",
-        "size": 2658108
+        "sha256": "b5ef146e9f83d8162e7f1ad27df2cb58fe03b27629645e6aeb4f2acea8fa263b",
+        "size": 2658486
       }
     },
     {
@@ -1847,8 +1849,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/fillomino.koplugin/main/",
       "zip": {
         "path": "dist/fillomino.zip",
-        "sha256": "99318b8e7379d0d80bc00462662850de3abef7c96dfb881be2a9c608b08a20e4",
-        "size": 273012
+        "sha256": "80d46be68338a3a0d9ed03041251b984b4468d46585ca30d50445ac2f0e67ddd",
+        "size": 273390
       }
     },
     {
@@ -1893,8 +1895,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/fireworks.koplugin/main/",
       "zip": {
         "path": "dist/fireworks.zip",
-        "sha256": "e19a6123603dd98fa8cb1f650f4caf6790bed03d4299c65ebb27ff7bd23383e2",
-        "size": 303632
+        "sha256": "1dad3d9f37743ae967b8acc208f98fdccc4b8816c2f97a325e072370dd915983",
+        "size": 304010
       }
     },
     {
@@ -1933,8 +1935,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/futoshiki.koplugin/main/",
       "zip": {
         "path": "dist/futoshiki.zip",
-        "sha256": "4cda70ad83117a8dfe335e55ee3a26ed9dd586bbf471d0927a34d90607805e4e",
-        "size": 256099
+        "sha256": "4822a5f35175b492405f14dbb08f9721f0f8b7e65cfd093e558251f72132a0f9",
+        "size": 256477
       }
     },
     {
@@ -1971,8 +1973,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/galaxies.koplugin/main/",
       "zip": {
         "path": "dist/galaxies.zip",
-        "sha256": "a848120baccf77e25365e3615f92aedd7e8b6e3165a9bb9f405cc09341e742c8",
-        "size": 241078
+        "sha256": "49af3f2116b69fcd8d07fc3e73b1701cd658db0fb21b459ce1a3d379225625c1",
+        "size": 241456
       }
     },
     {
@@ -2041,8 +2043,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/gamebook.koplugin/main/",
       "zip": {
         "path": "dist/gamebook.zip",
-        "sha256": "a1f684f1eb8911296872b1be5791909164678286b45729f00e7466a5780e262a",
-        "size": 530568
+        "sha256": "c1b68e805ce5ddcd3d1a395d3371654347f530122d7269866a5afd0263397fe5",
+        "size": 530946
       }
     },
     {
@@ -2081,8 +2083,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/go.koplugin/main/",
       "zip": {
         "path": "dist/go.zip",
-        "sha256": "328edc6b5414b51a67e7ab76e88abd194d2edc0a086c7e6b87818064c8a87343",
-        "size": 214712
+        "sha256": "622bc141a9eb46fd338cb0bb4063b0d476c54e8b2350f45afffbedb6d07c1227",
+        "size": 215090
       }
     },
     {
@@ -2121,8 +2123,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/gomoku.koplugin/main/",
       "zip": {
         "path": "dist/gomoku.zip",
-        "sha256": "68cf39baf716fa9b716e670bd91eec697cd807fca973bff07f55968a8a6fdc56",
-        "size": 215385
+        "sha256": "354f4e3b89f6f33736c86041fa3568f6db3bcf807c0273269eb08049c5cd63cd",
+        "size": 215763
       }
     },
     {
@@ -2169,8 +2171,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hangman.koplugin/main/",
       "zip": {
         "path": "dist/hangman.zip",
-        "sha256": "99600e98a2794faa497357c4c721e2a711ec228e019784de1e001fa0b40a7ca9",
-        "size": 287471
+        "sha256": "eae7b8a32b6b61b105601c6a2f63160bbbff7a821e71a3dd70fee9843363663c",
+        "size": 287849
       }
     },
     {
@@ -2209,8 +2211,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hanoi.koplugin/main/",
       "zip": {
         "path": "dist/hanoi.zip",
-        "sha256": "6a851f68266a3b11959c859bc83e4b4fedb8cb49b0f5b5a0c19216c921e7bf67",
-        "size": 218696
+        "sha256": "67e6dab2ca766a8d78b613b811966118cb28ea83ce3ac0db340b13dff9e9aa96",
+        "size": 219074
       }
     },
     {
@@ -2251,8 +2253,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/havannah.koplugin/main/",
       "zip": {
         "path": "dist/havannah.zip",
-        "sha256": "24d3c988893bccc286996e4e98067f11cb69a2706a122d8fcce33d42d95d2e8e",
-        "size": 248504
+        "sha256": "5f3a768d4257961584596564c8d5e470a6fc7306442cacefd158e43527268c31",
+        "size": 248882
       }
     },
     {
@@ -2293,8 +2295,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hex.koplugin/main/",
       "zip": {
         "path": "dist/hex.zip",
-        "sha256": "73d803cc44a3affd3cb4b95db1c02e652e3e61b179436243d732133ade19dd05",
-        "size": 235064
+        "sha256": "75ac9eebdf1b96f173365ddd34891a5d9df4b2480198a9d83323f2ac2d405a68",
+        "size": 235442
       }
     },
     {
@@ -2337,8 +2339,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/heyawake.koplugin/main/",
       "zip": {
         "path": "dist/heyawake.zip",
-        "sha256": "83be99f39a12adea9889d9b8dbd530a404e4af15d65b8901dd4f1f95c45d0d33",
-        "size": 242956
+        "sha256": "abb32cc21b2e0706fc873f78ef67533c9100d50752addfc262778afe170fba0d",
+        "size": 243334
       }
     },
     {
@@ -2379,8 +2381,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hidato.koplugin/main/",
       "zip": {
         "path": "dist/hidato.zip",
-        "sha256": "3c3c7b8182a629060b65bb7e4ad4af77db5779847bd080aa45ed128ca9160e62",
-        "size": 255316
+        "sha256": "8e277851425847c1e4b1b853421ff44718eeaa76607f61085dfeeb4733fe8a0b",
+        "size": 255694
       }
     },
     {
@@ -2419,8 +2421,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hitori.koplugin/main/",
       "zip": {
         "path": "dist/hitori.zip",
-        "sha256": "091b264126e4299905f790a4a67dec44660ba1f03ed02e983b9bced29d5758f7",
-        "size": 269478
+        "sha256": "4e3b3c23d6fb330904912bc1b5d6eeff43172f059a9ba6ee2d2e7375644afa87",
+        "size": 269856
       }
     },
     {
@@ -2455,7 +2457,7 @@
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "ac905cddb2bfbd0c7747f4338990b1646d539a9b1b2380ec32c7bbe8087881fb",
         "layouts.lua": "5434d05d58c30eaaa15ab6d2b989836dfb954132c305f241a9e678d5241ecf72",
-        "main.lua": "7e409a742d11ceb44153085f42be245409b2f74a96f66f036e0e28a40c082bd8",
+        "main.lua": "9457783c51d7a5d3745a2d24e093ed1ab5b71c8c9a8aabb9de54bfc99c783ea3",
         "regions.lua": "cdd312f3ad0419a3a27db22e6e5ae4e1bb0e103d648ddb4ffe33b538a22a8c2a",
         "screen.lua": "a5013506997d4819a56bf8701c084561df1bd786634df1906ed45bd18a24bd89",
         "images/jigsawsudoku.png": "90097fea60baddad2927c566671c0806d2a2a8b5eecde68035b99b1dcf8f4b1d",
@@ -2465,8 +2467,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/jigsawsudoku.koplugin/main/",
       "zip": {
         "path": "dist/jigsawsudoku.zip",
-        "sha256": "d55b543a495b7be643e853731c5f8f87b50a3787b51588a700e450a57876966c",
-        "size": 255723
+        "sha256": "e474f1ede1fe17283bb4b910b97edd346cc5de0f9f1bdc4c9405c409da6d49ce",
+        "size": 255805
       }
     },
     {
@@ -2505,8 +2507,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/kenken.koplugin/main/",
       "zip": {
         "path": "dist/kenken.zip",
-        "sha256": "dc76aad96c77b029af7ee3e79646cf0058580af4cb09726d929d5345e5b16e98",
-        "size": 259882
+        "sha256": "fff1d4635954ff45c66004f7225d50c132fc1f938363a3318d78ac9199ec12eb",
+        "size": 260260
       }
     },
     {
@@ -2553,8 +2555,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/klotski.koplugin/main/",
       "zip": {
         "path": "dist/klotski.zip",
-        "sha256": "1e099d8298dfda53a330474e85180ab7748c944d1b9f376ba1b3b2bf9c9df9ee",
-        "size": 264453
+        "sha256": "3181dd06d88bf4bf333c326d949cbb7cb1163624a9396a2aa238b729fb59b478",
+        "size": 264831
       }
     },
     {
@@ -2599,8 +2601,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/letterpyramid.koplugin/main/",
       "zip": {
         "path": "dist/letterpyramid.zip",
-        "sha256": "b3967fe9b8c6ce11dc190b48bd1960d27dfa8b37cc678b9f994ecd4f11ab66b3",
-        "size": 435402
+        "sha256": "332308b969a129f2af9dd94de870be6bea22c8b21aae96d58feedb831a77743a",
+        "size": 435780
       }
     },
     {
@@ -2643,8 +2645,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/liarsdice.koplugin/main/",
       "zip": {
         "path": "dist/liarsdice.zip",
-        "sha256": "44d294e982bbb9d88b52fa69af529c6ccd1c848d6bdd88a10615f3df2d6365b9",
-        "size": 292224
+        "sha256": "731f76a8481b0e62e8f649f5ec392dac363768670e99f7c8df544852fcf6029d",
+        "size": 292602
       }
     },
     {
@@ -2683,8 +2685,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/lightsout.koplugin/main/",
       "zip": {
         "path": "dist/lightsout.zip",
-        "sha256": "1ecce20c175ccec3d43f7a88938849f9fe05732c09f13f6b64102002aca1d89d",
-        "size": 224831
+        "sha256": "12b3fa1728e94fd69f2bfb13ac8240c795f4523ba3849ee1c69e4c54cc37f7b7",
+        "size": 225209
       }
     },
     {
@@ -2723,8 +2725,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/lightup.koplugin/main/",
       "zip": {
         "path": "dist/lightup.zip",
-        "sha256": "e485cc97900b48db6a0091a1c3504a0dd7f69a3db6af39e2074651e7bedc21c2",
-        "size": 237420
+        "sha256": "ae2258cc93cf8a002615f283f2583139897b4578c901f9ac4c1f2324c22e21ed",
+        "size": 237798
       }
     },
     {
@@ -2765,8 +2767,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/lits.koplugin/main/",
       "zip": {
         "path": "dist/lits.zip",
-        "sha256": "2bc3e09a1ce3bfd02ef49579306b5cfadd0249bcf2f1205a48cd6d7090dbb556",
-        "size": 229300
+        "sha256": "8b885dedf637affc6723b4cd91b7e98104cef63c23dac96f6e493f2704cef898",
+        "size": 229678
       }
     },
     {
@@ -2807,8 +2809,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/magnets.koplugin/main/",
       "zip": {
         "path": "dist/magnets.zip",
-        "sha256": "5d9c13d8180b4e5a79d028245ad1d235ff443384fd797ae1941c02ff16e0946e",
-        "size": 271889
+        "sha256": "0b8a4ad745f056ee1c75a3ccdad4377b019ebc0edf2a526bf47f5ef3786ae05d",
+        "size": 272267
       }
     },
     {
@@ -2853,8 +2855,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mahjong.koplugin/main/",
       "zip": {
         "path": "dist/mahjong.zip",
-        "sha256": "465e3b386dceeb061a35d7d85f1f501ec4640c9110958e63f2d5fc08a523d426",
-        "size": 330347
+        "sha256": "964c28b97f028487efff88ef21aee438abfbba2cac7a0f258a31b49353fc5e17",
+        "size": 330725
       }
     },
     {
@@ -2893,8 +2895,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mastermind.koplugin/main/",
       "zip": {
         "path": "dist/mastermind.zip",
-        "sha256": "7c334b5688468d2d5dbbe50aa656d346ebcfe3352077d7c62a80b7b5936d8dc9",
-        "size": 228256
+        "sha256": "0c6a044ec8b040088c471787e19a0038ccf13b224d08e9bba22ebe82d0d333c8",
+        "size": 228634
       }
     },
     {
@@ -2933,8 +2935,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/masyu.koplugin/main/",
       "zip": {
         "path": "dist/masyu.zip",
-        "sha256": "f70a520c9cb54246aa70b1ebd12d821c1cfa8bd90c69d9455ca9c9073a8c838d",
-        "size": 227932
+        "sha256": "264c42586ce0df67c2d4a83aaf34d1c146ec015a7cb5a07f0232571c993cc6c7",
+        "size": 228310
       }
     },
     {
@@ -2975,8 +2977,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mazeguide.koplugin/main/",
       "zip": {
         "path": "dist/mazeguide.zip",
-        "sha256": "395805133e6c2333ce09814b98bd00e4f0b578389a615aecc2aee19dc3fcecf2",
-        "size": 230771
+        "sha256": "d371c13bff8c183caeff65b99f8632c0c621130d71792f18267f0f0ff4d96d44",
+        "size": 231149
       }
     },
     {
@@ -3015,8 +3017,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/memory.koplugin/main/",
       "zip": {
         "path": "dist/memory.zip",
-        "sha256": "fc160d11b0d2c7538f5c68ae2216d36d8c40485f434a38032d5d4885c6a42e7d",
-        "size": 209999
+        "sha256": "5fb1a5c1a025a38bd77439bb30f6415d71c38190be8bfdc924633f55e3ded189",
+        "size": 210377
       }
     },
     {
@@ -3055,8 +3057,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mentalmath.koplugin/main/",
       "zip": {
         "path": "dist/mentalmath.zip",
-        "sha256": "9d9de6f0fa903708c624d4192be710242e33a1b74575e1a407f87cfc0ccad592",
-        "size": 223967
+        "sha256": "b880a646cbee1539c1dbcdc4079b3138e51c006c6ee28cdedb40d0118dcebe0c",
+        "size": 224345
       }
     },
     {
@@ -3097,8 +3099,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/minesweeper.koplugin/main/",
       "zip": {
         "path": "dist/minesweeper.zip",
-        "sha256": "88c5cc16a8b3322ee2efa296d891dca77a77c96b9f2486cda8e593925f053933",
-        "size": 227815
+        "sha256": "76416bc60d4dbfe801f0a65b49625870e655541af1163a52afec7f5e6332614a",
+        "size": 228193
       }
     },
     {
@@ -3137,8 +3139,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/morris.koplugin/main/",
       "zip": {
         "path": "dist/morris.zip",
-        "sha256": "d4f0a982ce0e3671e1d7d0f1c1cecc9df47b88e9c12abc0e80199fd91d18e9ae",
-        "size": 238823
+        "sha256": "40d0b9fbbac5073bfc21aaaf0c045d228eb23476545c4774b79a4871949f8bc6",
+        "size": 239201
       }
     },
     {
@@ -3181,8 +3183,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mosaic.koplugin/main/",
       "zip": {
         "path": "dist/mosaic.zip",
-        "sha256": "b52e6b27f726010498d081ea927525fa2f6cf7fb0159d8a8a1a7c77feba5b14e",
-        "size": 276249
+        "sha256": "11f852829d9e877a7e47cdeefe6a2808718aa6931e1d94b384855314838acf9a",
+        "size": 276627
       }
     },
     {
@@ -3221,8 +3223,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/mysteryface.koplugin/main/",
       "zip": {
         "path": "dist/mysteryface.zip",
-        "sha256": "227f37e83f6ef10a95a22f76e2bc27f366512470e9ef36eb4f1f5f54a0c615b0",
-        "size": 301083
+        "sha256": "2cebd2c039126831b4665da82fdf08305f9ae9f17ba91e583916aebec37c5e90",
+        "size": 301461
       }
     },
     {
@@ -3261,8 +3263,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/navalduel.koplugin/main/",
       "zip": {
         "path": "dist/navalduel.zip",
-        "sha256": "cf7b817b236109e0ee89cbcd58ebef09e50a03228ffb7fbf2f71b850ecdce83d",
-        "size": 244416
+        "sha256": "c5cbc1e5d061e317ab60e95d16067fc00ad0289d16d2e7e36360b2118b41deb5",
+        "size": 244794
       }
     },
     {
@@ -3301,8 +3303,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/netwalk.koplugin/main/",
       "zip": {
         "path": "dist/netwalk.zip",
-        "sha256": "1118b627f50b6f8af564f9243092dcba78db07458cfabca0e96f074377baba94",
-        "size": 230183
+        "sha256": "ba2ea86703a696fb3eb680f2ce3e067d8a70ab07889f714a731b6d8d4969324e",
+        "size": 230561
       }
     },
     {
@@ -3341,8 +3343,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/nonogram.koplugin/main/",
       "zip": {
         "path": "dist/nonogram.zip",
-        "sha256": "01f6ac2d281f30a30f3766dbc31d5c37a7107392bde25c93003d91e7c6f39d30",
-        "size": 252186
+        "sha256": "00dd0f9b9dff6162084aff29676fa79e86170f7a24dc98c8be146b5cfd8ddb8e",
+        "size": 252564
       }
     },
     {
@@ -3383,8 +3385,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/norinori.koplugin/main/",
       "zip": {
         "path": "dist/norinori.zip",
-        "sha256": "07aed01d724ac4d7f781c2ec9cff3acb576e2e2817f977f497b99b0177479751",
-        "size": 229590
+        "sha256": "6000f8239e7a523f601830ab8c3396197fd9c61510ea422d1e5b1ed5ed9e6d74",
+        "size": 229968
       }
     },
     {
@@ -3423,8 +3425,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/numberlink.koplugin/main/",
       "zip": {
         "path": "dist/numberlink.zip",
-        "sha256": "53292e213995ef566a5957c7c1659e81d0e2a4eb9c56cffa3666adf9c3050fac",
-        "size": 259824
+        "sha256": "6833b503b38a511cb81606ce6ccd21d75b67032caad7d4bd227317c5aaa3969e",
+        "size": 260202
       }
     },
     {
@@ -3465,8 +3467,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/numbrix.koplugin/main/",
       "zip": {
         "path": "dist/numbrix.zip",
-        "sha256": "536c2347612c4eb1a93d357e49ce3e9727c52ca6053db6271fb86d149e86296a",
-        "size": 253873
+        "sha256": "d64341641cd7fffd50a2075941c28fc8a86aa323244038dd5baa36177bdd3c17",
+        "size": 254251
       }
     },
     {
@@ -3511,8 +3513,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/numletters.koplugin/master/",
       "zip": {
         "path": "dist/numletters.zip",
-        "sha256": "c6c05e69d66fc9598c84758a0fdbf3d1416206eaf94a899cb67c8d94520008cf",
-        "size": 902031
+        "sha256": "c1a3ffb783aaa120e44323951f687cb68e6bc24e660b74cb3fabe96aa04bd7bd",
+        "size": 902409
       }
     },
     {
@@ -3551,8 +3553,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/nurikabe.koplugin/main/",
       "zip": {
         "path": "dist/nurikabe.zip",
-        "sha256": "bb550b2423ff03fb29df7ec474265ea5add8a6dbffdaaf40b6283c90851657b3",
-        "size": 241903
+        "sha256": "d30ffe8c004b48a16c692f429185763eb14310a8304692f9e14f52836afa9e67",
+        "size": 242281
       }
     },
     {
@@ -3584,7 +3586,7 @@
         "board_widget.lua": "82c4ba0926c2f303353024e5ebe31d62a72b8e19aac861da60af325b7bef7130",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "77a6cca74b08a07962c2cf909c587f9d9ce2189271f6eb6672c976f515035001",
-        "main.lua": "6bb3dcc7326e1fdbfa7928a4554ec54e5cfa8f393800389bb039da1c804fc9e0",
+        "main.lua": "335770b44b09d3d928457f0acd7c3b62ae7e63eeacbeced2475738956b1faa81",
         "screen.lua": "e78b9631d255f3c0d21afe878ea1ca3460db5c4cb7659054fbbfea93597cde02",
         "images/oddevensudoku.png": "80446a9b385b51458ef2102ae1f716dabbe3ee1028d1fa5c6a0ed03a74a04bb6",
         "images/oddevensudoku_fr.png": "3885587589cc4567b3b41dffb71f93e55b61b456ce6d62a81c47322a39e9ac76"
@@ -3593,8 +3595,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/oddevensudoku.koplugin/main/",
       "zip": {
         "path": "dist/oddevensudoku.zip",
-        "sha256": "76b9d3c1a3718a7bb7a213305e223387f59ec1d1e982028aebc1017638531a91",
-        "size": 250305
+        "sha256": "8456a545f911753b0240d4cfb531e1dc9b270981ee6d06dc8de5c9e4c0e1a0d8",
+        "size": 250387
       }
     },
     {
@@ -3628,7 +3630,7 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/opdsdir.koplugin/main/",
       "zip": {
         "path": "dist/opdsdir.zip",
-        "sha256": "166a756342c9a9b293a4ca4c76f6527db81d3254b3a47b2b3b9ac8338d919f28",
+        "sha256": "b08e16f10e3c0b1707104e250ec851e8e6e7c1963ae30f2178965f67294fe220",
         "size": 12471
       }
     },
@@ -3668,8 +3670,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/othello.koplugin/main/",
       "zip": {
         "path": "dist/othello.zip",
-        "sha256": "4f0425c472e5fd6da64781acaff442cc7e4676684a3fb26e802e700cf08406bd",
-        "size": 220130
+        "sha256": "455e2131b410c7215310a1749af5cd542db7c384648040635094d0ac4dce6195",
+        "size": 220508
       }
     },
     {
@@ -3756,8 +3758,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/partyquestions.koplugin/main/",
       "zip": {
         "path": "dist/partyquestions.zip",
-        "sha256": "c5c906d7843c860a1e94a6469a10e354f5ccde4f1caabb2107d7ee3ab6bd5c2d",
-        "size": 459976
+        "sha256": "6ac0cb623065ee90e3aca66182e9edfa9c28e712ee97345200972670e2682467",
+        "size": 460354
       }
     },
     {
@@ -3800,8 +3802,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/passeword.koplugin/main/",
       "zip": {
         "path": "dist/passeword.zip",
-        "sha256": "97a8437128128556b55960011f5d5b9f5779fffa78d46aeefd3f554ef7835958",
-        "size": 357664
+        "sha256": "18f3868a613f420b93d4becdfc846da08e6e07fc0c9576269fdbe175294cdcc3",
+        "size": 358042
       }
     },
     {
@@ -3850,8 +3852,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/pegsolitaire.koplugin/main/",
       "zip": {
         "path": "dist/pegsolitaire.zip",
-        "sha256": "9b6bec9c8ba0c00dc73002c55805a42415c9e39a1ac3a4f71ed644c76051fbe2",
-        "size": 261746
+        "sha256": "fd155ec298d045b605627e701a3097aff75b5a16de2721a3d75c720304770bbb",
+        "size": 262124
       }
     },
     {
@@ -3890,8 +3892,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/pickomino.koplugin/main/",
       "zip": {
         "path": "dist/pickomino.zip",
-        "sha256": "e9ad74f228d11889d992b82f8691b5c996f0e9097c4b372b8152f75ecb585c2b",
-        "size": 229507
+        "sha256": "65e266d4e1bf7a2ce205a7fc0813703dc8decedd7c5278587f3127eb609d40a1",
+        "size": 229885
       }
     },
     {
@@ -3934,8 +3936,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/pictionary.koplugin/master/",
       "zip": {
         "path": "dist/pictionary.zip",
-        "sha256": "d8531e0ea64798a195e54cc36a5856de77cc92a5a9046d05e7c044692f210052",
-        "size": 304430
+        "sha256": "828c47caa18e507daaa1d53e14ed84f3d6180676cac22a4233df887595d63e81",
+        "size": 304808
       }
     },
     {
@@ -3989,7 +3991,7 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/pluginmanager.koplugin/main/",
       "zip": {
         "path": "dist/pluginmanager.zip",
-        "sha256": "85d73693fe4058eb1a8e341fb0bb8f147480fa319cc1e4e261e5d6b545a2a123",
+        "sha256": "a161b6b34e17d16222bb3444a24a3eaf6b000ca323c2512dc3afcdb5a2b11c4e",
         "size": 101956
       }
     },
@@ -4035,8 +4037,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/quickcalc.koplugin/main/",
       "zip": {
         "path": "dist/quickcalc.zip",
-        "sha256": "d78b8e4d16c35cd224bec1e507aaaf9830bfd0c279c9c2ffabdf8c1f6531f37a",
-        "size": 288079
+        "sha256": "a3b9f662e12b8cda02c9d29e41d6a6c22be296cbf6b15bfe094c97683b343eea",
+        "size": 288457
       }
     },
     {
@@ -4093,8 +4095,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/quiz.koplugin/master/",
       "zip": {
         "path": "dist/quiz.zip",
-        "sha256": "876c42b10343c9e45245b039d5090f19e3636ad79fbea8752bdb825abcc21b8f",
-        "size": 467555
+        "sha256": "49bd67519e4401607fc3eda76515e7182ee0a7afd0c8458e1e30f18341a616df",
+        "size": 467933
       }
     },
     {
@@ -4137,8 +4139,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/randomizer.koplugin/main/",
       "zip": {
         "path": "dist/randomizer.zip",
-        "sha256": "2900e8a467b1b140f240179005492e0795d016657fedbc8c88033f0d3fb8bef8",
-        "size": 278772
+        "sha256": "de40d2a5caf6530b09ca6f54255e2aa4e8bab4f4f34d852c3771c88215dbaa1b",
+        "size": 279150
       }
     },
     {
@@ -4195,8 +4197,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/reference.koplugin/main/",
       "zip": {
         "path": "dist/reference.zip",
-        "sha256": "a055e501b3cd40ba5e76aa76f599a7ad6b7b689d7d5f79574c5bf54f60fef983",
-        "size": 387489
+        "sha256": "c9e519377a332a69a1eb95f646486f29e7daeefef2e6175c6bd65c33ea492520",
+        "size": 387867
       }
     },
     {
@@ -4235,8 +4237,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/rippleeffect.koplugin/main/",
       "zip": {
         "path": "dist/rippleeffect.zip",
-        "sha256": "a378c62942312406157b7e12bf57f4904e22968a3c3f11d27114dd72728b8b68",
-        "size": 256203
+        "sha256": "48a12fd3ceb6f63f670bd7c1efb5640efe70f28be2d9db1eba15b18b1023c973",
+        "size": 256581
       }
     },
     {
@@ -4268,7 +4270,7 @@
         "board_widget.lua": "a0b30d5e49163ea495dccf135811093ecc3a1ac7ca0430eea5aa8f7215a7c23d",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "e4d23d9151c82c59796dd9748d0822fd4c3a721ad9a4d331b41bb397fc8738a7",
-        "main.lua": "78c884623af456eafea091a149596f8d2b7196583261a7d10eb2927b3c71c50a",
+        "main.lua": "b4a2832221fa6eb8ade7fb33c1887d6806a686cf8d52fb7ffd6becbe31a8b4f1",
         "screen.lua": "dfc1262cd23673b917b3e844cfcc0ee68b39550b0155187d2cb837a44bc8e058",
         "images/sandwichsudoku.png": "3f09804c58d3d3c332989b7f6c188f07d2d30fb23c8e70210efefc871502b819",
         "images/sandwichsudoku_fr.png": "ecade033187afabb6b6e93865eeaa9a8e85e8b5b5d090dd59535a118a8a8746f"
@@ -4277,8 +4279,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/sandwichsudoku.koplugin/main/",
       "zip": {
         "path": "dist/sandwichsudoku.zip",
-        "sha256": "701fae4e07d7521f1ebd0e08737b772fdb88f99baf32d972ff26a59d373c491e",
-        "size": 261190
+        "sha256": "717f4002c12785c931a557c6e2f5ffa1b9daf606fdb795e0825745833aa6574a",
+        "size": 261274
       }
     },
     {
@@ -4327,8 +4329,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/scoresheet.koplugin/main/",
       "zip": {
         "path": "dist/scoresheet.zip",
-        "sha256": "167bea8de2ce946b3e23aeb6f3dcb9c1432d6d06ef520b5886673b00e09d57ad",
-        "size": 272955
+        "sha256": "76cb0a13d27135464924a214eea0d86bab97a4d0bc316791e069bbecaf7c3eaa",
+        "size": 273333
       }
     },
     {
@@ -4367,8 +4369,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/shikaku.koplugin/main/",
       "zip": {
         "path": "dist/shikaku.zip",
-        "sha256": "37a88ffd53c2134e25ab5554d23bdb9a8555c20a5db470009c144b34b3bbfdbd",
-        "size": 244973
+        "sha256": "0c341dd07b3b4ad8861bb423936c55f7c5ea807a486a5e5f5e290452601abf33",
+        "size": 245351
       }
     },
     {
@@ -4409,8 +4411,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/signpost.koplugin/main/",
       "zip": {
         "path": "dist/signpost.zip",
-        "sha256": "09f44bbe44521389129a496c518555f83d632c75d25b262d9fba5d2cb6f30454",
-        "size": 267827
+        "sha256": "fa39c0eaf8a59fb9b84244bfbeeb714c871b75e5e9edb259bfb92e32431a74d7",
+        "size": 268205
       }
     },
     {
@@ -4451,8 +4453,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/skyscraper.koplugin/main/",
       "zip": {
         "path": "dist/skyscraper.zip",
-        "sha256": "84d8c27f66387cd720d4efbfeb40a72c9c29bb21eeea57d22cec21b46deed9e5",
-        "size": 240069
+        "sha256": "53944fbf4ab708de6fac8f17739d3c65b8bd79911c13ce537a34221a3f03b552",
+        "size": 240447
       }
     },
     {
@@ -4491,8 +4493,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/slitherlink.koplugin/main/",
       "zip": {
         "path": "dist/slitherlink.zip",
-        "sha256": "234781a63cdc54a8235fb0e3702e3d91752885dda28f44dbeb3d742ab0f33484",
-        "size": 257657
+        "sha256": "276f971ea52807c82cb039bfd6157f679fccf05da6768fbad0e631c2d4555e23",
+        "size": 258035
       }
     },
     {
@@ -4539,8 +4541,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/sokoban.koplugin/main/",
       "zip": {
         "path": "dist/sokoban.zip",
-        "sha256": "04102255701abb9e80966c8956f4658f13b3017d88e7bbfaf1de2909fbea68c6",
-        "size": 250427
+        "sha256": "6b9e68da3ff6ec6925f9aadba360971ba0d76308cbc4ec80bcf9645e65313328",
+        "size": 250805
       }
     },
     {
@@ -4613,8 +4615,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/solitaire.koplugin/main/",
       "zip": {
         "path": "dist/solitaire.zip",
-        "sha256": "86615f098d03c29606de17f6fd536dccb479c954ded642f6cc0b658a4cf5433c",
-        "size": 501140
+        "sha256": "48a304fa596d727ccfd63357fbd92526f31b9308312feeff369b4f8b0e29d148",
+        "size": 501518
       }
     },
     {
@@ -4669,8 +4671,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/spellingbee.koplugin/main/",
       "zip": {
         "path": "dist/spellingbee.zip",
-        "sha256": "44280fa95f398b0acf1961c1fde75ddbfe6085e2be18a870c2e370c32a7e7b70",
-        "size": 461623
+        "sha256": "7e5e0014705656a34314eac7b6acee2cdccc77bcdd3f99639c8779524c396641",
+        "size": 462001
       }
     },
     {
@@ -4711,8 +4713,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/spotdiff.koplugin/main/",
       "zip": {
         "path": "dist/spotdiff.zip",
-        "sha256": "635d3b7c7b2c40141fe7b7bbdb593a234e05904deca3b7a1ca0a9aac43358dfc",
-        "size": 259466
+        "sha256": "49e5298de974f81b00958f96a0c57f813ba599385e7427a06cf8cf0323719554",
+        "size": 259844
       }
     },
     {
@@ -4751,8 +4753,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/starbattle.koplugin/main/",
       "zip": {
         "path": "dist/starbattle.zip",
-        "sha256": "0a6308706393a07357376a7a008e069cf39f6761d81cefe587d039c6c2e13afd",
-        "size": 226845
+        "sha256": "48036b24728fb0607121b86711db2a8b71727f01762bf928f492a9028a1f03a9",
+        "size": 227223
       }
     },
     {
@@ -4791,8 +4793,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/stealthsubs.koplugin/main/",
       "zip": {
         "path": "dist/stealthsubs.zip",
-        "sha256": "b05a5b97a1a88b8c83c6599c2a5c475904da74406352d161bd6c214fa517b6d2",
-        "size": 256952
+        "sha256": "76881520fa9e3b56fb05e8461900e394af3ca8c83cce180d20718b897c76ae7b",
+        "size": 257330
       }
     },
     {
@@ -4841,8 +4843,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/stopwatch.koplugin/main/",
       "zip": {
         "path": "dist/stopwatch.zip",
-        "sha256": "e6ab8187206c5c0f95d568fb7a1ef1c8652565e4ef674607aa44ae4ff41a38d2",
-        "size": 292311
+        "sha256": "78fd2325802b4cbdfe3652c222b42b47e25a58445a52393cced100ed8b1b0711",
+        "size": 292689
       }
     },
     {
@@ -4876,7 +4878,7 @@
         "daily_seed.lua": "a99dc79ab5335c9ac1e414d5e3fefaff88640fe8bb2c0300a064c89734bbbe5e",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "88ad01d6711920341fe7af1bddaad14307e210f5241fb291f61bb3a9167cf9cf",
-        "main.lua": "d78dc2e095d1e7f1398e88bfaa6ac8bb7ec692ee4cfd73855d1714e19f83cd90",
+        "main.lua": "bc01b84ec6dd2221727c46c51eb4af7a63406d0e99befb1ee8c9ce1365818465",
         "screen.lua": "dd9a067658ad2c48f8a6b3848adc5728a86af75960ec68b91e244588399168ee",
         "images/sudoku.png": "4a129975aa597e28838b5fb8e6bfc0ac7648f32bf397f64dd71837155955bb8a",
         "images/sudoku_fr.png": "cfd1b96ef3f2fe31820c6b7ca87f1524c266ec50bb84414232e51915d54c0994"
@@ -4885,8 +4887,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/sudoku.koplugin/main/",
       "zip": {
         "path": "dist/sudoku.zip",
-        "sha256": "d6f815f69a71c14c7dc7e7c454fb40e55cb844cb4ce68e3f10d42fb723f61a1c",
-        "size": 246148
+        "sha256": "7d3dad881c88edf721465df8f20c0a8adb25f954009f5b30aaf117abe6d1cdbb",
+        "size": 246229
       }
     },
     {
@@ -4918,7 +4920,7 @@
         "board_widget.lua": "5d707b545e4f874d9a77337f5a8685010ef5e8f219c3666cfb3e36831969de9f",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "85bc3ca71e0ffba6e4740bcaad9018f01003ffeba181f776aac1b7f5c128b83c",
-        "main.lua": "b992c350ff4cbebc240f7dcaad7979fd8ee9a4485426d8068be71d67df9e8b71",
+        "main.lua": "59d6d579738eb220cafb925e4cb820c1c58f2a248ed9124e95cd9ecf00b908e9",
         "screen.lua": "d1ee46a7fc14c061228e3f38f1ecf4f02a541529c2bf283f31223e603aada50b",
         "images/killer-sudoku.png": "3bd464d27a48a13e748d796921a2d9d8f2f88daafd593a4f3eafff8ec4f81423",
         "images/killer-sudoku_fr.png": "b6a21553f065eda86402601be3074b38c7ebf6d1a8749a367d57a801237925f3"
@@ -4927,8 +4929,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/sudokukiller.koplugin/master/",
       "zip": {
         "path": "dist/sudokukiller.zip",
-        "sha256": "7beb32859e363f271c7e911ea40ae637e318d219fc51bf3890a1a916fa82052f",
-        "size": 258637
+        "sha256": "322fc9f21c95b3a4564c8c69bc262b56ec3b2356314f8b348fc2713483dbe235",
+        "size": 258717
       }
     },
     {
@@ -4960,7 +4962,7 @@
         "board_widget.lua": "b746f8e5458f07d68ecd2ade823c1e82c8aebc0211835641c20af0b1c772486a",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "bc5ff567467192e55bd1c8f6bab0d7d6fea000f37c473632b40b40c405b082b7",
-        "main.lua": "7dc73fd4b001e0d8099877f9e012c8fac816106a97f57cb95282c4576b039596",
+        "main.lua": "1d07cc82204261c49f1fe15d23813906c10a2e54c5453ff60c0b218d43f90afe",
         "screen.lua": "5d885147d4cd7731afc7cc24beb4bdd25e7b8680630cdc48d0d41a34a728a8e0",
         "images/sudokux.png": "8c486710ca37c358e19a4310766bd79a1713b9cbca71673f96b0e38d8caafd1c",
         "images/sudokux_fr.png": "1819ddf7e222d5f8b30e3c84c585f31eaf5d29e6454e589ddb56142036f0b434"
@@ -4969,8 +4971,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/sudokux.koplugin/main/",
       "zip": {
         "path": "dist/sudokux.zip",
-        "sha256": "a0cf289f96b7742517ac402bb7a8924b0e514a68fdae114467102e8c12811b04",
-        "size": 240100
+        "sha256": "1ef4497f13c62252955742423527c28645bc0fdbe9d2e3adfa629f23db64d463",
+        "size": 240182
       }
     },
     {
@@ -5009,8 +5011,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/suguru.koplugin/main/",
       "zip": {
         "path": "dist/suguru.zip",
-        "sha256": "7a56a8a2aae1cb4ae4f8cfa02d4088574169f2e9e5f8aac4ec46ee7d0cf7404f",
-        "size": 246057
+        "sha256": "17fe269f943fd494276fbf3d7182dcccaadb1eeb8337a1b680770877e3036ec7",
+        "size": 246435
       }
     },
     {
@@ -5054,8 +5056,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/taboo.koplugin/master/",
       "zip": {
         "path": "dist/taboo.zip",
-        "sha256": "b6e947bd98ed46f4a451efea6e46b6186821aeccc05c2b400b8175c4816ed4d1",
-        "size": 509519
+        "sha256": "d5a202f5eb8d243a1107c6b2075f9386c75c93c577a6b10de76f500ad281e11a",
+        "size": 509897
       }
     },
     {
@@ -5096,8 +5098,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tapa.koplugin/main/",
       "zip": {
         "path": "dist/tapa.zip",
-        "sha256": "6fd6ff79c400c960a4f3736a62bba2bc183db7dd01ac139d8872e63402ccb5d1",
-        "size": 245305
+        "sha256": "563f206e90a4751b9ba02cf6a72a1a10f0a7c7bd30adfb3cbfd823c2a3aab44a",
+        "size": 245683
       }
     },
     {
@@ -5136,8 +5138,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tatami.koplugin/main/",
       "zip": {
         "path": "dist/tatami.zip",
-        "sha256": "8ae92f1e31dc981979d97a451900325d01acd4bc5fe1447d769b245ec6da83a1",
-        "size": 260497
+        "sha256": "544c29d7f493c590e5d2c214098213af5b5ecd610ca3e0355e664982b2b625cb",
+        "size": 260875
       }
     },
     {
@@ -5176,8 +5178,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tents.koplugin/main/",
       "zip": {
         "path": "dist/tents.zip",
-        "sha256": "802659695ce5585f84c6ae28faa235a1c299dab5c6dd9e5c16fffb699abf4df4",
-        "size": 247641
+        "sha256": "122e831406f77286412a3d25a8df26fe28828bc485a4d892b181cb2778157912",
+        "size": 248019
       }
     },
     {
@@ -5218,8 +5220,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/textadventure.koplugin/main/",
       "zip": {
         "path": "dist/textadventure.zip",
-        "sha256": "9bed7783823c74529dbea11846f5bd56636d4386ef283fb4e42e09559bc79be2",
-        "size": 294260
+        "sha256": "9e89fd775e5f232f3161177cfe06747d322b037fffbc8523bfc9f2d4a405b060",
+        "size": 294638
       }
     },
     {
@@ -5251,7 +5253,7 @@
         "board_widget.lua": "608516334c2808f756d73b1f0abb5c893543f504efefcc77bde57c5b41723539",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "79c158be797453d5e5f5c1a5d416c9eb96fb81a5fffadfa8324604bff4cdf4fe",
-        "main.lua": "29a14d5aef42a381c88bb33d5cff993e4e0424b6b9a155939f66a66299ce8724",
+        "main.lua": "52b7898a678bb3c42bef738ec8b8da7fa79ca783edba2693d8e582a49b3e9b56",
         "screen.lua": "741ee8212b06fc1c421eb036f5a68989ac67918804a0a041300640c0cbd58b75",
         "images/thermosudoku.png": "7691dc54aa831e19ea94e8e724ceaa61d29b16ed2e6435809f58cd03c77a2428",
         "images/thermosudoku_fr.png": "1154b649cb79ccd6419ad4f4c7edcd61630e063ebabb618b3ba88cc278edd655"
@@ -5260,8 +5262,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/thermosudoku.koplugin/main/",
       "zip": {
         "path": "dist/thermosudoku.zip",
-        "sha256": "d263ea4734f2874ca059d8e1a442df6e0fb88fd416e9685c726165b5363d8fc6",
-        "size": 250429
+        "sha256": "4bbf1bccef17cfec028571712c4bf74bdf5fecd3b1e623d1aad54cfe7fb2523f",
+        "size": 250512
       }
     },
     {
@@ -5304,8 +5306,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/threerounds.koplugin/main/",
       "zip": {
         "path": "dist/threerounds.zip",
-        "sha256": "7173d995583ff2783bce01aa00134e7eb4914ed6aa9cf9c322a1a703d313fc74",
-        "size": 356776
+        "sha256": "7bd107fa12f76685f3cf2364d578a65de0b3612f9f9b0c0576186bcfb6b2e304",
+        "size": 357154
       }
     },
     {
@@ -5348,8 +5350,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tracks.koplugin/main/",
       "zip": {
         "path": "dist/tracks.zip",
-        "sha256": "3ecba21623969a2698be012cc4a01b239beb01828dff3ed987d9b611471a1b1d",
-        "size": 251565
+        "sha256": "231f4cc2dcae093bcd20c82cb1f92a7a09e392992f0730e51d641fa783acbb5c",
+        "size": 251943
       }
     },
     {
@@ -5396,8 +5398,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/trafficjam.koplugin/main/",
       "zip": {
         "path": "dist/trafficjam.zip",
-        "sha256": "ce34d16205a844786ded0a665270eecc187cc8479b4b7cedccaad4357d30b290",
-        "size": 266846
+        "sha256": "4865dd140f648de4e302f27479994a81d5c2b864f3a0902a26c602369df0b7af",
+        "size": 267224
       }
     },
     {
@@ -5442,8 +5444,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tsumego.koplugin/main/",
       "zip": {
         "path": "dist/tsumego.zip",
-        "sha256": "ee349b801cce6d5410f59f608c91285f38745c5f5bb88327aee12e0f961cba2e",
-        "size": 257246
+        "sha256": "7f0a3b843b0eadbd19814a43205b376d2f7db17aa85b7750761c560d3cd606aa",
+        "size": 257624
       }
     },
     {
@@ -5530,8 +5532,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/undercover.koplugin/main/",
       "zip": {
         "path": "dist/undercover.zip",
-        "sha256": "4df4276ea3fc92b93bb211ddc935e5c35e5c51ab102074e629294b9da6a94558",
-        "size": 326048
+        "sha256": "00069c8c9bbe1d65cfc7c0f3693c79459a13edbe320d5c32652851cad09b44eb",
+        "size": 326426
       }
     },
     {
@@ -5594,8 +5596,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/werewolf.koplugin/main/",
       "zip": {
         "path": "dist/werewolf.zip",
-        "sha256": "af6c04275e4157097976a9fddb222e17a7a8b2d25b50f210c4ce18a75f72753c",
-        "size": 384316
+        "sha256": "c97b819d04268c7b45ad65cecbd658df246180fa79e9356721e08bcb54896862",
+        "size": 384694
       }
     },
     {
@@ -5704,8 +5706,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/whoami.koplugin/main/",
       "zip": {
         "path": "dist/whoami.zip",
-        "sha256": "72cf1f7fffe13536a312100e94e432b9a21f1960a9c7a6a761cc6d7c122ad887",
-        "size": 374831
+        "sha256": "90cec872d09fa0b3cdb6b96c7bf0f70ae1039b7df0825d335683dd44eec03390",
+        "size": 375209
       }
     },
     {
@@ -5737,7 +5739,7 @@
         "board_widget.lua": "1c7ccbb30323495cbc0f4f7d816d27c48a76efbdb01a5998cca156f20a8b23b7",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "b7358d2780e930ac205b2b081ebd828fe8dcc80656468f5c012fd2f065b34142",
-        "main.lua": "d5bfbdd5e6fb82bd8efb4e62bdaf5772289b50af4e412510874a1a4062251c54",
+        "main.lua": "165a14a3d3ba8b64c53db76ce1fff19cc3b42d8ce4323b3e19098a559619fa64",
         "screen.lua": "fd64378bcdbc83d10e6c16ec1b04a91b26e4eecce7c1f72919ded5c5169b348e",
         "images/windoku.png": "fe0ee79d4110bc13174da61f49b2f86e4d76a615ce2e9f273578d5a1b592cd32",
         "images/windoku_fr.png": "505525f3a037b1b706f88e50d78981ade076f6b92f58053c99a8aa046949ded4"
@@ -5746,8 +5748,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/windoku.koplugin/main/",
       "zip": {
         "path": "dist/windoku.zip",
-        "sha256": "e6488b16cabb8d2462531473f6e586be6edb186aeac82ffb72dd6b863ab0c24e",
-        "size": 239122
+        "sha256": "b641541f0574803d29d9e49d4cd101af1c240fc974b9cf24e95071a29c3cfcc6",
+        "size": 239204
       }
     },
     {
@@ -5794,8 +5796,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordladder.koplugin/main/",
       "zip": {
         "path": "dist/wordladder.zip",
-        "sha256": "5d6f523f4b652c27a93089c6d53f54668b390258fdf1c1f530815a3ed44272bd",
-        "size": 275058
+        "sha256": "676bc3434d5de6f9c9d07b82373548531db394695519a0a1b0340957a9ef902b",
+        "size": 275436
       }
     },
     {
@@ -5846,8 +5848,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordle.koplugin/main/",
       "zip": {
         "path": "dist/wordle.zip",
-        "sha256": "6e62b14b944fd779e73a921d821bd40f994a4a4ea80ed2eb810e46838203f7c1",
-        "size": 279105
+        "sha256": "cf3d1f8bdaf69eb57691c3834ca1f2fed6d5430c959b988311ed25c451fe74ed",
+        "size": 279483
       }
     },
     {
@@ -5906,8 +5908,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordpyramid.koplugin/main/",
       "zip": {
         "path": "dist/wordpyramid.zip",
-        "sha256": "32b2d5bfd9daa2564796d37b8b81a392e48ec48b03596b8051e244629f57c40e",
-        "size": 470976
+        "sha256": "9701b80fc9c20bdb03c9daf6b6a55ea9fcb078b1115a2205f190676c93c3b5ef",
+        "size": 471354
       }
     },
     {
@@ -5954,8 +5956,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordsearch.koplugin/main/",
       "zip": {
         "path": "dist/wordsearch.zip",
-        "sha256": "da1c72eabe484189b8e6f2afe16b281ac8f57e1902c850ab411d086edf656f69",
-        "size": 381399
+        "sha256": "6bad92746c410e2a82ff75246e4c156d00ac1e3a6ef23ac0ccbef0aa1ee5446f",
+        "size": 381777
       }
     },
     {
@@ -5987,7 +5989,7 @@
         "board_widget.lua": "69662e0aa52d005b5f6d49d348acf52ad9bb497178421758528151c65230f205",
         "i18n.lua": "60b0a583e37dad43557e2c532b467601cadf6852af6aed3c19bc0054caf49d1d",
         "i18n_fr.lua": "a803b5f1a605850819bbb09c2fc5b98a5c56ead160e2380794490c050e33685c",
-        "main.lua": "b0ce6e0bd06e80decef508d63f1f4166ff77a0fddd817837b89ec224d8871019",
+        "main.lua": "1d52e31fa4bd2319396b21b2e6f798a7b91143f6272350e84fc1e7740e23c7ca",
         "screen.lua": "fb1fbc7d6ed40b548f8046ca830b08a8c60e8611d9a0b592d51079a168504f05",
         "images/xvsudoku.png": "eb0a2ee4036591480ec685c1874a2dbe9099463985b1b57df735beeb49e911fb",
         "images/xvsudoku_fr.png": "488729309c81709048a81946eb10cf7fb7367f832e9d12422301c3992594c475"
@@ -5996,8 +5998,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/xvsudoku.koplugin/main/",
       "zip": {
         "path": "dist/xvsudoku.zip",
-        "sha256": "3f49cf87b266b16b7e3dd62534891693f9af52d44e9729c5b45d9d29c9febf1a",
-        "size": 252438
+        "sha256": "0e13fecb9062c044d4ac1b75890bf7344c0754aa1193c2b5e0d585fa202d3836",
+        "size": 252519
       }
     },
     {
@@ -6038,8 +6040,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/yahtzee.koplugin/main/",
       "zip": {
         "path": "dist/yahtzee.zip",
-        "sha256": "834fdcd00640b32625a4f16829ff8b71419322c783f48d59e5610f2e615a43d8",
-        "size": 273317
+        "sha256": "00981e4cb1a2f1617133fa3bfb81e5a4ccb9789da00f3a37721065f69014b127",
+        "size": 273695
       }
     },
     {
@@ -6080,8 +6082,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/ygame.koplugin/main/",
       "zip": {
         "path": "dist/ygame.zip",
-        "sha256": "494391c414535a77ae31083b48331df29d78d35e74d6296181b562acdc0185ce",
-        "size": 238628
+        "sha256": "0032628b2758a954be50bf377da61f0dba9013095315fec35b7b24dcb717f831",
+        "size": 239006
       }
     }
   ]

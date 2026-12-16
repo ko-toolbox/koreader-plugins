@@ -205,8 +205,10 @@ Plugins no longer load their screen or data at KOReader startup.
 - Cards tied to KOReader's own plugins show only when that plugin is on
   (`self.ui.<dir name>`) and in use: News (`news.lua`: the News downloader's
   folder from `news_settings.lua`, without calling its `lazyInitialization`,
-  which would create the folder), Read today (a `sum(duration)` on
-  `page_stat_data` since midnight), Check for new books (Book Drop with a
+  which would create the folder), Reading (`reading.lua`: seconds per local
+  day from `page_stat_data`, grouped in SQL with `date(start_time,
+  'unixepoch', 'localtime')` over the last 400 days for the streak; tap opens
+  the statistics plugin's `onShowCalendarView`), Check for new books (Book Drop with a
   server set). The News card syncs through `loadConfigAndProcessFeeds` inside
   `Trapper:wrap`, then calls `NetworkMgr:afterWifiAction()` itself: KOReader
   only does it for a sync started from its menu.
