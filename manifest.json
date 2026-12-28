@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "repo": "ko-toolbox/koreader-plugins",
   "common": {
     "version": "1.27.0",
@@ -5313,6 +5313,46 @@
       }
     },
     {
+      "id": "tictactoe",
+      "dir": "tictactoe.koplugin",
+      "fullname": "Tic-Tac-Toe",
+      "description": "Tic-Tac-Toe, classic or ultimate (nine boards in one), against the computer or a friend.",
+      "description_i18n": {
+        "fr": "Morpion, classique ou ultime (neuf grilles en une), contre l'ordinateur ou à deux.",
+        "es": "Tres en raya, clásico o definitivo (nueve tableros en uno), contra el ordenador o un amigo.",
+        "de": "Tic-Tac-Toe, klassisch oder ultimativ (neun Felder in einem), gegen den Computer oder zu zweit."
+      },
+      "category": "board",
+      "version": "0.1.0",
+      "files": [
+        "_meta.lua",
+        "ai.lua",
+        "board.lua",
+        "board_widget.lua",
+        "i18n_fr.lua",
+        "main.lua",
+        "screen.lua",
+        "images/tictactoe.png"
+      ],
+      "sha256": {
+        "_meta.lua": "5f4b1c06131296c04147f1ae84a52711fea9f276675e533ba644fd7b6a1f28ea",
+        "ai.lua": "74c5c9b051351fda38b571c137f02697f933fb501f5fd6feb244280961935600",
+        "board.lua": "ec60c5251b3db581a746fa03a43cceda99add4e300a5200e14e56284d8599b1e",
+        "board_widget.lua": "c832d2008d66ee57e27ce11d7a93c5485dc09302e881ec3baa7bcb37a6051c72",
+        "i18n_fr.lua": "c98a97af68076e49c74018ee6f5a08bf365a1d80c994e646b4e89e541ba7b7f8",
+        "main.lua": "924583ac26e9d0de8e1b3c7361c854d506aa68ca5a91deccf81076ca94ecf5ce",
+        "screen.lua": "5b15cedfcefffcafe611d1363592f71c5a9815caa44fdcad0b027ac08ccdbf6e",
+        "images/tictactoe.png": "a7dbfb764f825f7bbdab3f3086ff2f2eb75a767881571aca826dcd982e2996aa"
+      },
+      "common_lib": "common",
+      "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tictactoe.koplugin/main/",
+      "zip": {
+        "path": "dist/tictactoe.zip",
+        "sha256": "2af7f665ebd37443d4d9872c8b8701be0cb43a11bd4cfc9bbf43b36861899c56",
+        "size": 220351
+      }
+    },
+    {
       "id": "tracks",
       "dir": "tracks.koplugin",
       "fullname": "Train Tracks",
@@ -5367,7 +5407,7 @@
         "de": "Schiebepuzzle: Schiebe Autos und Lastwagen in ihrer Spur, um das schwarze Auto aus dem Parkplatz zu holen. 2400 Level in vier Schwierigkeitsstufen, Tipps und Tägliche Herausforderung."
       },
       "category": "classic",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "files": [
         "_meta.lua",
         "board.lua",
@@ -5383,9 +5423,9 @@
         "images/trafficjam_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "22710d3f1f3a074d4915133bd43aee0a004666e70c507871e32b0551b5c3e0f5",
+        "_meta.lua": "304f0998c0a7f3e1555d764fedbdceeec5db28148926e27a9b4a4f08d21f12f0",
         "board.lua": "7799e8c52707b99bf6769c7b7250c98f7fdd93592fbeb08488602856d510f885",
-        "board_widget.lua": "fcb0c98c836abe247e3b3dc6a69470b552e046a5c068c6f9155b6be1507e2264",
+        "board_widget.lua": "e12198c4d6754e5935e6898a4fc35a0fc70944258752210b9f802d79f4f42965",
         "i18n_fr.lua": "9bcf81a73c209144c1e3c1f6c0474c45c3245ac4971ddfcf61daf5c3932721fd",
         "levels.lua": "cf9171aa482bcc8e209a7198393b16fcdd3a7fad542815c26f15a96b7ad6a7a9",
         "levels_data.lua": "d76858f77d1b22e568c3d81f492753325d9d9068854ee5f1cbcb8fd7c924ccc8",
@@ -5400,8 +5440,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/trafficjam.koplugin/main/",
       "zip": {
         "path": "dist/trafficjam.zip",
-        "sha256": "3e1db609cde7bd68d63d12fb6561e13406fe4693d8311454ccea67ae74293e30",
-        "size": 267224
+        "sha256": "ca564172c562405ceb36e4c1c3ac51672df83d60c3076c3c58cc6066e3308cbb",
+        "size": 267247
       }
     },
     {

@@ -210,6 +210,13 @@
   (spellingbee 2026-11-18: letter taps showed nothing until Enter).
 - KOReader's Button shrinks wide letters or wraps them, so keyboards set one
   font size for every key.
+- **There is no `Blitbuffer.COLOR_GRAY_C`.** The greys are E, D, `LIGHT_GRAY`
+  (0xCC), B, `GRAY` (0xAA), 9, `DARK_GRAY` (0x88), 7 to 1. A missing constant
+  is `nil`, and `paintRect` with a `nil` colour paints black, silently
+  (tictactoe 2026-12-28: the last move's cell came out black and hid its O;
+  seen only in a render; `trafficjam`'s grid lines too, black since its
+  first version, fixed in 1.2.5). Both carry `test_colors_spec.lua`, which
+  checks every `COLOR_*` name in `board_widget.lua`: copy it.
 - In landscape the side panel is narrow. Keyboard games opt into
   `landscape_controls_ratio`.
 - Long tile and menu labels: let them wrap onto two lines instead of "…".

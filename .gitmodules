@@ -541,3 +541,7 @@
 	path = havannah.koplugin
 	url = https://github.com/ko-toolbox/havannah.koplugin.git
 	branch = main
+[submodule "tictactoe.koplugin"]
+	path = tictactoe.koplugin
+	url = https://github.com/ko-toolbox/tictactoe.koplugin.git
+	branch = main

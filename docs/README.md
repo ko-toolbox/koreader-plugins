@@ -6,7 +6,7 @@ A collection of game and utility plugins for [KOReader](https://koreader.rocks/)
 
 ---
 
-## 🎮 Games (119 plugins)
+## 🎮 Games (120 plugins)
 
 | Plugin | Description |
 |---|---|
@@ -114,6 +114,7 @@ A collection of game and utility plugins for [KOReader](https://koreader.rocks/)
 | [Text Adventures](https://github.com/ko-toolbox/textadventure.koplugin) | Play interactive fiction: a Z-machine interpreter for Infocom and Inform stories (.z3 .z5 .z8 .zblorb), with autosave. |
 | [Thermo Sudoku](https://github.com/ko-toolbox/thermosudoku.koplugin) | Sudoku with thermometer constraints |
 | [Three Rounds](https://github.com/ko-toolbox/threerounds.koplugin) | Team guessing party game in three rounds with the same deck of famous names: describe freely, then one word only, then mime. |
+| [Tic-Tac-Toe](https://github.com/ko-toolbox/tictactoe.koplugin) | Classic 3×3 or ultimate (nine boards in one), against the computer at three levels or with a friend on one reader. |
 | [Towers of Hanoi](https://github.com/ko-toolbox/hanoi.koplugin) | Move a stack of discs |
 | [Traffic Jam](https://github.com/ko-toolbox/trafficjam.koplugin) | Sliding-block puzzle: slide the cars and trucks along their lanes to get the black car out of the car park. 2400 levels in four difficulties, hints and a Daily Challenge. |
 | [Train Tracks](https://github.com/ko-toolbox/tracks.koplugin) | Lay a railway from A to B that matches the row and column counts |
