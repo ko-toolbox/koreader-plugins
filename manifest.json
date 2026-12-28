@@ -211,7 +211,7 @@
         "de": "Ordne die Buchstaben neu, um Wörter zu finden"
       },
       "category": "words",
-      "version": "1.7.8",
+      "version": "1.7.9",
       "files": [
         "_meta.lua",
         "answers_en.lua",
@@ -232,7 +232,7 @@
         "images/anagram_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "9df4a78688611257ea3a8c9de106b1e21304b19fd2e4cc4dd7f8ac14f8187fa3",
+        "_meta.lua": "649fe88d5cececc2d8b912a51d6a4ddcfc1f5a1dab5735f3be27270803e7f1db",
         "answers_en.lua": "005af296c5eb38a76cb06108221497e726febbf76ad24b7739df34c2e32275a5",
         "answers_fr.lua": "a659ae6cdfb5b15c0a89c5c4eeea16a23fc6f69ae031569ad56e88608d311b70",
         "board.lua": "eb88586cba1b1892cee43536b83e905b517994eb2b7390b58577b7a0ae8846e5",
@@ -246,7 +246,7 @@
         "rules.lua": "c305e684f74c1dbb9524d15575fd648c3ed1e717af04aa80f81fd1ca6e711228",
         "screen.lua": "f27e3828485ad876f4c560f7d25ae31cbd65b7d3cd254f4d417b394d5954ad0c",
         "words_en.lua": "3b7e6429019114f8e7dd21e681c91117a8ff357a33fc48810856a1cf55655ae1",
-        "words_fr.lua": "38ea013f3d383ec3720829cac59ed0ee021f8ce7ad6f8b3236f12dd20214f5b8",
+        "words_fr.lua": "a33d619802569801e0eba62af94a778fd3dd9d37f3bf20edabea09c05602ec0b",
         "images/anagram.png": "0c9fd8568a18ac27346993889206dc7cb905f58212c757dbcd25e6aa158a9f44",
         "images/anagram_fr.png": "c1cc71ae145b4cef251c64f64d764c562d3c8324c359ea0d6c627fe8f1f2aa07"
       },
@@ -254,8 +254,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/anagram.koplugin/main/",
       "zip": {
         "path": "dist/anagram.zip",
-        "sha256": "189d55baf7727782fac4498f045f0bfab7798d2074e4073b25e34439baf294a6",
-        "size": 347094
+        "sha256": "78e8dbcaf8b3b37b34a2b61d3e4f0af0b440b62483451f0abc98f7954d87afd4",
+        "size": 347090
       }
     },
     {
@@ -597,7 +597,7 @@
         "de": "Finde Wörter, indem du benachbarte Buchstaben im Gitter verbindest — allein oder mit Freunden am Tisch."
       },
       "category": "words",
-      "version": "1.7.8",
+      "version": "1.7.9",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -615,7 +615,7 @@
         "images/boggle_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "05865ca8ea4123fbece11ee468fbd1d1901d05ef82024f5098af88b3e0c5e9df",
+        "_meta.lua": "785d7b73555f71a7eace81a7dab70c20e431803ed21d68a00118b337c6d04454",
         "blocklist.lua": "fe132de974c8190cf34abb647b6538fc13f5a35ed233da70fa246ad9a50b323b",
         "board.lua": "c3c2d835ba6544f205da3e9a5c03c31382b85e6d01ce0113287ddae02ddbdf10",
         "board_widget.lua": "2307c8235d77dd8ee2d873cf98ec5d3b4d784c2e157a3384a5be9c24106a80fe",
@@ -625,8 +625,8 @@
         "party_screen.lua": "a67d05c57d40950ec0b2782d884afee8f5fcca2039808c1591ab3095d6021ea5",
         "rules.lua": "3edf9b768fe5decd647cf3e6c9a62893020c620069adee8cd2ab867a33dd509e",
         "screen.lua": "c500c8d1aa1fba2e8c57c6724b368a05c3f787ac02e1966995067a8a600bd722",
-        "words_en.lua": "b955439be27a321de7f0f6fe9a2cfa3f1a682398e9ae3e56db7280aba2eff472",
-        "words_fr.lua": "87a2c33323a11f05a425f0a14fb82c16c10bb5c647103d0cb01a68bc52ea2fd6",
+        "words_en.lua": "5547757eb9c5591269e78bdf2e3985c5dee0aa70f273dd03622a2d0f7617e43f",
+        "words_fr.lua": "7f15754e645d1a296a7aa8c3ce6d846cc7654369272fd8f5e8d109a078453a20",
         "images/boggle.png": "b84dcc8cefda13a86d4e56b3c157dcc5dada06f268135ee99ed1eda9ebc33080",
         "images/boggle_fr.png": "6e294ab5df67714c2ce22f378fac1e087a0baa20b75d99f30f9fdc002b0b211c"
       },
@@ -634,8 +634,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/boggle.koplugin/main/",
       "zip": {
         "path": "dist/boggle.zip",
-        "sha256": "41375848bdd01732b807807aa92682121850c088c9d3629308f31a128d9940ea",
-        "size": 935160
+        "sha256": "02a3b7aff0da112d7b0749c74a7770553a0e27e7e3140cea6b5c040ff386f6cb",
+        "size": 935084
       }
     },
     {
@@ -2140,7 +2140,7 @@
         "de": "Klassisches Wortratespiel. Errate das Wort, bevor das Galgenmännchen fertig gezeichnet ist."
       },
       "category": "words",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -2156,7 +2156,7 @@
         "images/hangman_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "fbc82881f8f811ec11e5609c594df0298508e6503a968725db5e86d6f22a39ab",
+        "_meta.lua": "e7c902f45908659350ed49b061e6f2244df1da7f60da3e7c547c91aad9aa5225",
         "blocklist.lua": "bfe694d2c4eeaba3e6b65d6fe128cee5a703cc20d7161db2b1fc871fb66f2beb",
         "board.lua": "dcd3f36c294c0d9af70c553dc43d6e35df7ed18950069f4830f42b4f6fd51192",
         "board_widget.lua": "1711b2e6f43eec1de796205938df5f0ee22e87894d5d263c41ec9cbc98feae6b",
@@ -2165,7 +2165,7 @@
         "party_game.lua": "aceccc03d03b6b7159b07be2189ecd6834efb83e3cd72984da8912243ed89ec7",
         "screen.lua": "5ac0f10de897751ffed9772d5ae2981ef982f203dfd49364c469e9eacb376c6e",
         "words_en.lua": "128b1fd7bf2ed89a7f2ae3ea5081d3bca18263fc2aae6423bc8057f24e964d23",
-        "words_fr.lua": "df8df20c51911ed582d19352dad952701f1dae0f07af1709ee3804d5bf224d70",
+        "words_fr.lua": "a2dd521c340a54c40b15d6dd00919bbc7ff0d0fac8db6573515c6a6225f76a59",
         "images/hangman.png": "61c8fbccaa022fc23043dc4aa482c8d6b953c80b1a73d0ee0e5ca726f50e309a",
         "images/hangman_fr.png": "b969321121a6417270184b1df363e082f5893d66ef3c8b7c48d84025e4131157"
       },
@@ -2173,8 +2173,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hangman.koplugin/main/",
       "zip": {
         "path": "dist/hangman.zip",
-        "sha256": "03e270e7b0700aa7fd383f0541d1f64146df89ca7a23d57d52698d81cafad49d",
-        "size": 287849
+        "sha256": "0480af198d406240deec556c16a232a70e6b2141342956b89841e7967ccfd578",
+        "size": 287846
       }
     },
     {
@@ -3484,7 +3484,7 @@
         "de": "Zieht Buchstaben und findet das längste Wort; zieht Zahlen und trefft das Ziel."
       },
       "category": "words",
-      "version": "1.7.8",
+      "version": "1.7.9",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -3499,15 +3499,15 @@
         "images/numletters_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "8d664eacd43ab08a8caaf06fef86cf5a96a3f6942eb32cc8e3c31af406344ed4",
+        "_meta.lua": "2ea50955139a58004fc067257d94c23cf98028fbafd465c386654d8665dc677f",
         "blocklist.lua": "fe132de974c8190cf34abb647b6538fc13f5a35ed233da70fa246ad9a50b323b",
         "board.lua": "e0b206b52bc8233cfe0a470b28a72d302cd653a5eb6514a57d4fec98d96757cc",
         "i18n_fr.lua": "3b41702f20609d88e09ebcb2ccb398bc49b2f08e2a624af5082bddc620c3866b",
         "main.lua": "8f9c8513965a0e3891661564415f44f3d160b7e3efcab964db2d7e0296cadecd",
         "match.lua": "5ffc3391930dc7ce36d535256984787c973054554e502991cf1f87b11a03b3b6",
         "screen.lua": "4be018b8f0fa098a58efc1436e5fbca3ada85b7c3e74370d880cd8b407b63b8f",
-        "words_en.lua": "b955439be27a321de7f0f6fe9a2cfa3f1a682398e9ae3e56db7280aba2eff472",
-        "words_fr.lua": "87a2c33323a11f05a425f0a14fb82c16c10bb5c647103d0cb01a68bc52ea2fd6",
+        "words_en.lua": "5547757eb9c5591269e78bdf2e3985c5dee0aa70f273dd03622a2d0f7617e43f",
+        "words_fr.lua": "7f15754e645d1a296a7aa8c3ce6d846cc7654369272fd8f5e8d109a078453a20",
         "images/numletters.png": "cd318b51a9b1e2cd9ac966b86d4d97339f8960ecab1c06880180277dfbb904cb",
         "images/numletters_fr.png": "8941a9bce0b162b6cb625e87a7b3d457b288bf76674c96f0b9bcd89ec69673e0"
       },
@@ -3515,8 +3515,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/numletters.koplugin/master/",
       "zip": {
         "path": "dist/numletters.zip",
-        "sha256": "ebb97d5f03cda03b55999bb5dada458583496a1a166463dd52500ee2ef941832",
-        "size": 902409
+        "sha256": "99f65990e36b5850dd5dbd26691c0988353e72b14c14cc31f9770cbb6c553a79",
+        "size": 902333
       }
     },
     {
@@ -4630,7 +4630,7 @@
         "fr": "Formez des mots avec sept lettres autour d'une lettre centrale"
       },
       "category": "words",
-      "version": "1.3.8",
+      "version": "1.3.9",
       "files": [
         "_meta.lua",
         "board.lua",
@@ -4651,7 +4651,7 @@
         "images/spellingbee_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "3fa3a787259507016e8285c54beab1ebe1afc70530f00c1470e65975ad0a89e1",
+        "_meta.lua": "1d301c463df7112c1954ccd5c9946e1dac4eb11945320559ca2fc729477500a3",
         "board.lua": "63e1ce1846ff51c47a38e7f741adb1311d7f3d8f72ac827fbb90f56f78dc8d2a",
         "board_widget.lua": "1e699e64bac6b56e8a7eba20f5898330908a545e1c7052fb34e68e23f867530d",
         "i18n_fr.lua": "92b29be60c31dbfeacdb4d8650c4abe36d58ba431b1ddb51ab5263e34f1d4f5b",
@@ -4664,8 +4664,8 @@
         "puzzles_fr.lua": "ac18b4947d50628f1a8aef8594a9ee6909fcf72a4e4e9c1af20c378d8de013bb",
         "rules.lua": "15184859d2fe3a6086ed4fadd738b54aa96c80bb49cdf3e64adae0d70a2b875d",
         "screen.lua": "784fd981643897943b6adb46aa326f3cd0471e61cd2d64266c0a1f5b0b7d8be6",
-        "words_en.lua": "d565405f2db1419678e8215a488dd1ace1f199000ac199526b998f4f5081f67d",
-        "words_fr.lua": "ef140774bdfeb1cc5eba1e433c9ae2ba5adf9519c98f21a0c76adc99ffef0e03",
+        "words_en.lua": "b5e1ae1c8b8c24c370a0cface7abdf3c065def6bd2897f297eca64c4884826ac",
+        "words_fr.lua": "59f83fcfc9f0969835f2f517226740b26f43bdd78478215815d8dde205cbbd06",
         "images/spellingbee.png": "1a9be89541a5c33c2325cec2ff5001b5c4605dd38c4e9274eb0f395040fb5262",
         "images/spellingbee_fr.png": "5ef3d994dd90c7e45ba599f23ff0f84d926d822b690b582dfb3c5a8685c36726"
       },
@@ -4673,8 +4673,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/spellingbee.koplugin/main/",
       "zip": {
         "path": "dist/spellingbee.zip",
-        "sha256": "3f5d05459be1f3cc00f2fb4af7a4c4bf1ff13a861af59bd400e5dfc0b3dd43dc",
-        "size": 462001
+        "sha256": "95155639ec11d504457b933041feff406a8ba3dbb16abd6c8bab4b8efd248808",
+        "size": 461979
       }
     },
     {
@@ -5332,7 +5332,8 @@
         "i18n_fr.lua",
         "main.lua",
         "screen.lua",
-        "images/tictactoe.png"
+        "images/tictactoe.png",
+        "images/tictactoe_fr.png"
       ],
       "sha256": {
         "_meta.lua": "5f4b1c06131296c04147f1ae84a52711fea9f276675e533ba644fd7b6a1f28ea",
@@ -5342,7 +5343,8 @@
         "i18n_fr.lua": "c98a97af68076e49c74018ee6f5a08bf365a1d80c994e646b4e89e541ba7b7f8",
         "main.lua": "924583ac26e9d0de8e1b3c7361c854d506aa68ca5a91deccf81076ca94ecf5ce",
         "screen.lua": "5b15cedfcefffcafe611d1363592f71c5a9815caa44fdcad0b027ac08ccdbf6e",
-        "images/tictactoe.png": "a7dbfb764f825f7bbdab3f3086ff2f2eb75a767881571aca826dcd982e2996aa"
+        "images/tictactoe.png": "a7dbfb764f825f7bbdab3f3086ff2f2eb75a767881571aca826dcd982e2996aa",
+        "images/tictactoe_fr.png": "815f197a1e4bc0f8ffd52c953fb461e85c436bbc6d020fcdaf0a108e272fc897"
       },
       "common_lib": "common",
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/tictactoe.koplugin/main/",
@@ -5433,8 +5435,8 @@
         "progress.lua": "09179afca1da303c118d74797ff5927491bfde220c8dd00b8fab43550300a2e9",
         "screen.lua": "c957045898105f43b89670e8596925b415b7d9666f8d50779cffd5013d461c6d",
         "solver.lua": "0d177506b4f715a1635ec87b97d37b20e82c846f1f3f2ce7f5c5422b3c10987d",
-        "images/trafficjam.png": "e3e216c9d36b196c36a4227f05cd72363cc9b79f0d5c2955521c753c391c2274",
-        "images/trafficjam_fr.png": "90adca214475ab5e36b0bb6caab7f8917611af73ca44f6d40848807b7c3ab83f"
+        "images/trafficjam.png": "1cf227615f687a866bdb5f3ca9377a045f78c22f0f10ea342660d1a14cd84ac9",
+        "images/trafficjam_fr.png": "64587524fe311a8c8da1158ebe6c4624fd555fa85c7421f1e79325fff0946668"
       },
       "common_lib": "common",
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/trafficjam.koplugin/main/",
@@ -5805,7 +5807,7 @@
         "de": "Verwandle ein Wort in ein anderes, einen Buchstaben nach dem anderen."
       },
       "category": "words",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "files": [
         "_meta.lua",
         "accepted_fr.lua",
@@ -5821,8 +5823,8 @@
         "images/wordladder_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "c5b035e6e145f982531d967efccb0340e42012b3cba80be185530ce866d6ec90",
-        "accepted_fr.lua": "dfc22d057397671727781a5dfad4cd9aaffc7ea8283be3ad3851d2d614b1739c",
+        "_meta.lua": "68da13c0badd2464382de35d6ef72bc5727e80eb112b058a88d0ad8076e679c8",
+        "accepted_fr.lua": "83aaeead52e6af4316aa27ca3efb583144436574b56fd872c4960cf5666db5db",
         "blocklist.lua": "bfe694d2c4eeaba3e6b65d6fe128cee5a703cc20d7161db2b1fc871fb66f2beb",
         "board.lua": "a8b7e54f58af5760c00d795cb17735942946d5e1c1379e0933d609d7354ca51b",
         "board_widget.lua": "33d02bf3d7869c533f35749bb5aef8abc16b71e439f24ad59fece7a829a39d9c",
@@ -5830,7 +5832,7 @@
         "main.lua": "5344af1a1489638eaa6ad96c1985b5eca2b3125884cd5021f45f70cde6c44e85",
         "screen.lua": "8101605f9ba3c10019a733c93718abd427d3a84498d27f4453c11c2bd38218dd",
         "words_en.lua": "d247e40535a31f38cb0881d3e4be137058b5e1763d63ffedc4a763071c028744",
-        "words_fr.lua": "20d4b4181a0bb38e58c2dd757ebf17437f46de1b4c0ac29fe220904512ea3242",
+        "words_fr.lua": "437daf76d13cd30a16a88044be4d79b4153da8684ec416d068e7e98a131be9ea",
         "images/wordladder.png": "10114c42a5170baed443bed36bc4a7e58567def23a00f85b6ee79bc6049225ec",
         "images/wordladder_fr.png": "a9af6fb701e4304da61da405177f333e32bb68994b543a135cee7d54e3455db0"
       },
@@ -5838,8 +5840,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordladder.koplugin/main/",
       "zip": {
         "path": "dist/wordladder.zip",
-        "sha256": "81d5ac26c6edc23115b2943d5974e0d3c6e031efd738b4187b9f088b740ca8a6",
-        "size": 275436
+        "sha256": "dbe5de23dc8e4e0c2676dd3fcdcdca6511d8885e43018de9aff9cf39a95d2f4d",
+        "size": 275406
       }
     },
     {
@@ -5853,7 +5855,7 @@
         "de": "Errate das versteckte Wort in 6 Versuchen. Buchstabenhinweise leiten jeden Versuch."
       },
       "category": "words",
-      "version": "1.8.4",
+      "version": "1.8.5",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -5871,12 +5873,12 @@
         "images/wordle_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "c5163f3fae26a90f0698adbb5a8a1598b27c5a668e5b81fe181735e0f74402e4",
+        "_meta.lua": "355d1741e5b1a0b7b6d098a5f450d3453f8170e28543849497f69c1ada796c92",
         "blocklist.lua": "bfe694d2c4eeaba3e6b65d6fe128cee5a703cc20d7161db2b1fc871fb66f2beb",
         "board.lua": "36abc80ef7c2f41c0fd989a08724d10cb04073cbe988d7c0a69fa6596bf0ad0d",
         "board_widget.lua": "9d27ff82d642b9c017825d7a3b1e5bf1b826c60bd09bbdb0ddb936d023c3b9f2",
-        "guesses_en.lua": "666f36ef92cf69ec816283efecb8435bac0d47f751f7f5caa6abd03ea425126c",
-        "guesses_fr.lua": "3818cdfc767c9c4942ecee6ede2690eb1bb45b2856821f2e6026c43c27968bed",
+        "guesses_en.lua": "88acacc3e4747406cbb133e69a9dc19ae9fa2b7ce3c79cd7b54a47d3b856496e",
+        "guesses_fr.lua": "9c7be7754e009447293fbabc770639f16fe64106ec9750b19e57c903163b4d3f",
         "i18n_fr.lua": "c59d8f26e4178e72c19776f0382c34e7a198a7047e2b61def12ba694425c247b",
         "main.lua": "b227cc06771f31f6697b5a94d4078ca2206c9b5ba5b01729575953ab6f23f0b5",
         "party_game.lua": "7f2863205e9d8f676c6299b33db756a2d7b84869778989aee05661fcc8bcb2f8",
@@ -5890,8 +5892,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordle.koplugin/main/",
       "zip": {
         "path": "dist/wordle.zip",
-        "sha256": "dec42fa293bab215295db6658bd8672d493c545d33430eb6cfb6fab5dfbfb9c1",
-        "size": 279483
+        "sha256": "b61c3538b77c7e6bc3528d1952bacf0c9f4f1361e367a6c3ef20416bfa5d75f3",
+        "size": 279466
       }
     },
     {
@@ -5965,7 +5967,7 @@
         "de": "Finde versteckte Wörter in einem Buchstabenraster"
       },
       "category": "words",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -5981,7 +5983,7 @@
         "images/wordsearch_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "ed0623f4befbfd830b406f6906cffd7a96b2666a158e02d24a8f7158edce679c",
+        "_meta.lua": "cff46aa81be9f5f948ad9e6bff6e737fe8da932ddfba74c7460ce5035ec08d0c",
         "blocklist.lua": "fe132de974c8190cf34abb647b6538fc13f5a35ed233da70fa246ad9a50b323b",
         "board.lua": "68f0453af696e6bf6256c3f50dde60e6f1ba605930c35371740922ee6a67aafc",
         "board_widget.lua": "ce7a78204a0db6425459a1ab3ca227ff444eef680a32191446465f9979d4ca6a",
@@ -5989,8 +5991,8 @@
         "main.lua": "698f94df712434d04fe2693bac6180471cfc8bbdd8a5fdd81c8d838e28199c7f",
         "party_match.lua": "fc6d2639c41f89ece65373834ec073bf4cffec8ddccc983043e3d131ad9db9b8",
         "screen.lua": "8cb9dbd9f74e2d414265914dff1bfaee3143b751476d401610b4d9a91ebb9d6c",
-        "words_en.lua": "8f5b17f88bcb7f8789c238ee27fcfd1df39053679e2265c837ec1812371e5af6",
-        "words_fr.lua": "9a11e172ae5cc7486358c249a912199d0fab279671de43810c17a0a4f3f3fd36",
+        "words_en.lua": "03a274277a3d8ff613472021e75d93cd24029ce50431635bc54f17b4946211c6",
+        "words_fr.lua": "1c1b285a31914d533de27c9dcba60f8fa1b47f2a40dd56887f6c3aabcf8151b9",
         "images/wordsearch.png": "0193d268d8ab8c5cdb3969595d310e6eca2ea10c7aee915b66bb4f8003e67673",
         "images/wordsearch_fr.png": "880aeb196dbdcbcc609cef32b81396e34977dbd35b2e04c73bc889d56cc5b697"
       },
@@ -5998,8 +6000,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/wordsearch.koplugin/main/",
       "zip": {
         "path": "dist/wordsearch.zip",
-        "sha256": "512ea0299956df4f8f47e66fe75964d899de240cdca3402a2f31a437292c5492",
-        "size": 381777
+        "sha256": "ed041affd8d5b75bff21c753e4fe2e00b70a32d6327fa543c1d12e49c131ec56",
+        "size": 381750
       }
     },
     {
