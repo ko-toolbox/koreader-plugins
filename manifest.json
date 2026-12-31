@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "repo": "ko-toolbox/koreader-plugins",
   "common": {
     "version": "1.27.0",
@@ -2140,7 +2140,7 @@
         "de": "Klassisches Wortratespiel. Errate das Wort, bevor das Galgenmännchen fertig gezeichnet ist."
       },
       "category": "words",
-      "version": "1.6.5",
+      "version": "1.6.6",
       "files": [
         "_meta.lua",
         "blocklist.lua",
@@ -2156,10 +2156,10 @@
         "images/hangman_fr.png"
       ],
       "sha256": {
-        "_meta.lua": "e7c902f45908659350ed49b061e6f2244df1da7f60da3e7c547c91aad9aa5225",
+        "_meta.lua": "efe7a86f8cd3fdc19995498b2a6dccd5c1bd815b4b49d3eedeb2c78607e39b81",
         "blocklist.lua": "bfe694d2c4eeaba3e6b65d6fe128cee5a703cc20d7161db2b1fc871fb66f2beb",
         "board.lua": "dcd3f36c294c0d9af70c553dc43d6e35df7ed18950069f4830f42b4f6fd51192",
-        "board_widget.lua": "1711b2e6f43eec1de796205938df5f0ee22e87894d5d263c41ec9cbc98feae6b",
+        "board_widget.lua": "a5570efd3fed1f30ee6ae3e73b807ff1bd34abe134fabe8ea25acf05eabe87f6",
         "i18n_fr.lua": "45702aae0a2f6bff176c682e93cf72082c2e81d9711edbb1e48c8f28bb41bccb",
         "main.lua": "6657378b7e5548ad20da1a43c177694591e28a378afcb643071d573a76b60177",
         "party_game.lua": "aceccc03d03b6b7159b07be2189ecd6834efb83e3cd72984da8912243ed89ec7",
@@ -2173,8 +2173,8 @@
       "raw_base_url": "https://raw.githubusercontent.com/ko-toolbox/hangman.koplugin/main/",
       "zip": {
         "path": "dist/hangman.zip",
-        "sha256": "0480af198d406240deec556c16a232a70e6b2141342956b89841e7967ccfd578",
-        "size": 287846
+        "sha256": "565aa08e810f6aa9d3c7b375e4aa096ae5d0bf476534680572fc13d1847002fc",
+        "size": 287938
       }
     },
     {
